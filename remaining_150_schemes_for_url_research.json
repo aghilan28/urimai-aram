@@ -1,0 +1,902 @@
+[
+  {
+    "scheme_id": "tn-kalaignar-magalir-urimai-thogai",
+    "scheme_name": "Kalaignar Magalir Urimai Thogai Scheme",
+    "current_application_url": "https://kmut.tn.gov.in/",
+    "current_source_url": "https://kmut.tn.gov.in/"
+  },
+  {
+    "scheme_id": "tn-cmchis",
+    "scheme_name": "Chief Minister's Comprehensive Health Insurance Scheme",
+    "current_application_url": "https://www.cmchistn.com/",
+    "current_source_url": "https://www.policybazaar.com/health-insurance/govt-scheme/chief-minister-comprehensive-health-insurance-scheme/"
+  },
+  {
+    "scheme_id": "tn-elderly-health-insurance",
+    "scheme_name": "Chief Minister's Elderly Health Insurance Scheme",
+    "current_application_url": "https://www.cmchistn.com/",
+    "current_source_url": "https://www.smcinsurance.com/health-insurance/articles/tamil-nadu-elderly-health-insurance-scheme"
+  },
+  {
+    "scheme_id": "tn-muthulakshmi-reddy-maternity-benefit",
+    "scheme_name": "Dr. Muthulakshmi Reddy Maternity Benefit Scheme",
+    "current_application_url": "https://picme3.tn.gov.in/",
+    "current_source_url": "https://sarkariyojana.com/dr-muthulakshmi-maternity-benefit-scheme/"
+  },
+  {
+    "scheme_id": "tn-social-security-pension-widow",
+    "scheme_name": "Tamil Nadu Social Security Pension — Widow Pension (Destitute Widow Pension Scheme with Pradhan Mantri Vidhawa Pension Yojana support)",
+    "current_application_url": "https://www.cra.tn.gov.in/online_sssp.php",
+    "current_source_url": "https://www.cra.tn.gov.in/about_schemes.php"
+  },
+  {
+    "scheme_id": "tn-social-security-pension-disability",
+    "scheme_name": "Tamil Nadu Social Security Pension — Differently Abled Pension (with Pradhan Mantri Divyangjan Pension Yojana support)",
+    "current_application_url": "https://www.cra.tn.gov.in/online_sssp.php",
+    "current_source_url": "https://www.cra.tn.gov.in/about_schemes.php"
+  },
+  {
+    "scheme_id": "tn-construction-workers-welfare-board",
+    "scheme_name": "Tamil Nadu Construction Workers Welfare Board — welfare assistance scheme",
+    "current_application_url": "https://tnuwwb.tn.gov.in/",
+    "current_source_url": "https://tnuwwb.tn.gov.in/docs/welfare-claim.pdf"
+  },
+  {
+    "scheme_id": "tn-cmupt-farmer-security",
+    "scheme_name": "Chief Minister's Uzhavar Padhukappu Thittam",
+    "current_application_url": "http://www.revenue.tn.gov.in/lr_cmupt.html",
+    "current_source_url": "http://www.revenue.tn.gov.in/lr_cmupt.html"
+  },
+  {
+    "scheme_id": "tn-free-house-site-patta-adw",
+    "scheme_name": "Samathuva Vettu Manai Thittam — Free House Site Patta for Adi Dravidar and Scheduled Tribe families",
+    "current_application_url": "https://www.tnadw.tn.gov.in/schemes/samathuva-vettu-manai-thittam",
+    "current_source_url": "https://www.tnadw.tn.gov.in/schemes/samathuva-vettu-manai-thittam"
+  },
+  {
+    "scheme_id": "tn-perunthalaivar-kamarajar-breakfast-scheme",
+    "scheme_name": "Perunthalaivar Kamarajar Breakfast Scheme (formerly Chief Minister's Breakfast Scheme)",
+    "current_application_url": "https://www.tnsocialwelfare.tn.gov.in/en/specilisationsnutritious-meal-programme/chief-ministers-breakfast-scheme",
+    "current_source_url": "https://www.tnsocialwelfare.tn.gov.in/en/specilisationsnutritious-meal-programme/chief-ministers-breakfast-scheme"
+  },
+  {
+    "scheme_id": "pudhumai-penn-scheme",
+    "scheme_name": "Pudhumai Penn Scheme (Moovalur Ramamirtham Ammaiyar Higher Education Assurance Scheme)",
+    "current_application_url": "https://penkalvi.tn.gov.in/",
+    "current_source_url": "https://penkalvi.tn.gov.in/"
+  },
+  {
+    "scheme_id": "tamil-pudhalvan-scheme",
+    "scheme_name": "Tamil Pudhalvan Scheme",
+    "current_application_url": "https://penkalvi.tn.gov.in/",
+    "current_source_url": "https://penkalvi.tn.gov.in/"
+  },
+  {
+    "scheme_id": "pm-kisan-samman-nidhi",
+    "scheme_name": "Pradhan Mantri Kisan Samman Nidhi",
+    "current_application_url": "https://pmkisan.gov.in/",
+    "current_source_url": "https://pmkisan.gov.in/"
+  },
+  {
+    "scheme_id": "pmfby-crop-insurance",
+    "scheme_name": "Pradhan Mantri Fasal Bima Yojana",
+    "current_application_url": "https://pmfby.gov.in/",
+    "current_source_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9735_20260829_18493301.pdf"
+  },
+  {
+    "scheme_id": "vbg-ramg-rural-employment",
+    "scheme_name": "Viksit Bharat Guarantee for Rozgar and Ajeevika Mission (Gramin) — rural employment guarantee (successor to MGNREGA)",
+    "current_application_url": "https://nrega.nic.in/",
+    "current_source_url": "https://www.newsdrum.in/national/centre-notifies-vb-g-ram-g-wages-as-mgnrega-replacement-takes-effect-from-july-1-12122390"
+  },
+  {
+    "scheme_id": "pradhan-mantri-awas-yojana-gramin",
+    "scheme_name": "Pradhan Mantri Awas Yojana — Gramin (PMAY-G)",
+    "current_application_url": "https://pmayg.dord.gov.in/",
+    "current_source_url": "https://www.sarkaridarapan.com/sarkari-yojana/pm-awas-yojana-gramin-pmay-g-2026"
+  },
+  {
+    "scheme_id": "pm-ujjwala-yojana",
+    "scheme_name": "Pradhan Mantri Ujjwala Yojana",
+    "current_application_url": "https://www.pmuy.gov.in/",
+    "current_source_url": "https://www.pmuy.gov.in/"
+  },
+  {
+    "scheme_id": "pm-vishwakarma",
+    "scheme_name": "PM Vishwakarma",
+    "current_application_url": "https://pmvishwakarma.gov.in/",
+    "current_source_url": "https://csc.gov.in/pmvishwakarma"
+  },
+  {
+    "scheme_id": "pm-svanidhi",
+    "scheme_name": "PM Street Vendor's AtmaNirbhar Nidhi",
+    "current_application_url": "https://pmsvanidhi.mohua.gov.in/",
+    "current_source_url": "https://pmsvanidhi.mohua.gov.in/Default/ViewFile/?id=Loan+Operations+Guidelines.pdf&path=MiscFiles"
+  },
+  {
+    "scheme_id": "pmjay-vay-vandana-70plus",
+    "scheme_name": "Ayushman Bharat PM-JAY — Ayushman Vay Vandana (senior citizens aged 70 and above)",
+    "current_application_url": "https://beneficiary.nha.gov.in/",
+    "current_source_url": "https://snomedct.abdm.gov.in/states/status-implementation"
+  },
+  {
+    "scheme_id": "tn-smart-family-card-pds",
+    "scheme_name": "Tamil Nadu Smart Family Card (Public Distribution System)",
+    "current_application_url": "https://www.tnpds.gov.in/pages/newsmartcard",
+    "current_source_url": "https://www.tnpds.gov.in/pages/newsmartcard"
+  },
+  {
+    "scheme_id": "tn-antyodaya-anna-yojana",
+    "scheme_name": "Antyodaya Anna Yojana — Tamil Nadu",
+    "current_application_url": "https://www.tnpds.gov.in/",
+    "current_source_url": "https://nfsa.gov.in/portal/Coverage_Entitlements_NFSA_AA"
+  },
+  {
+    "scheme_id": "pm-poshan-school-meals",
+    "scheme_name": "PM POSHAN (Pradhan Mantri Poshan Shakti Nirman)",
+    "current_application_url": "https://pmposhan.education.gov.in/",
+    "current_source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082323"
+  },
+  {
+    "scheme_id": "tn-unorganised-workers-welfare-board",
+    "scheme_name": "Tamil Nadu Unorganised Workers Welfare Board (umbrella board and Labour Card)",
+    "current_application_url": "https://tnuwwb.tn.gov.in/",
+    "current_source_url": "https://tnuwwb.tn.gov.in/docs/welfare-claim.pdf"
+  },
+  {
+    "scheme_id": "tn-manual-workers-welfare-board",
+    "scheme_name": "Tamil Nadu Manual Workers Social Security and Welfare Board",
+    "current_application_url": "https://tnuwwb.tn.gov.in/",
+    "current_source_url": "https://labour.tn.gov.in/pdf/FORMS_10-11.pdf"
+  },
+  {
+    "scheme_id": "tn-drivers-automobile-workers-board",
+    "scheme_name": "Tamil Nadu Unorganised Drivers and Automobile Workshop Workers Welfare Board",
+    "current_application_url": "https://tnuwwb.tn.gov.in/",
+    "current_source_url": "https://thanjavur.nic.in/social-security-scheme/"
+  },
+  {
+    "scheme_id": "tn-handloom-weavers-welfare-board",
+    "scheme_name": "Tamil Nadu Handlooms and Handloom Silk Weaving Workers Welfare Board",
+    "current_application_url": "https://tnuwwb.tn.gov.in/",
+    "current_source_url": "https://indiacode.nic.in/ViewFileUploaded?path=AC_TN_85_372_00009_00009_1551352270389%2Fnotificationindividualfile%2F&file=tn-handlooms-and-handloom-silk-weaving-workers-social-security-and-welfare-scheme-2006.pdf"
+  },
+  {
+    "scheme_id": "tn-gig-workers-welfare-board",
+    "scheme_name": "Tamil Nadu Platform-Based Gig Workers Welfare Board",
+    "current_application_url": "https://tnuwwb.tn.gov.in/",
+    "current_source_url": "https://www.thehindu.com/news/national/tamil-nadu/minister-announces-welfare-measures-for-drivers-gig-and-construction-workers/article71416653.ece"
+  },
+  {
+    "scheme_id": "pmay-urban-2-0",
+    "scheme_name": "Pradhan Mantri Awas Yojana — Urban 2.0",
+    "current_application_url": "https://pmaymis.gov.in/",
+    "current_source_url": "https://pmay-urban.gov.in/"
+  },
+  {
+    "scheme_id": "tn-free-farm-power",
+    "scheme_name": "Free power supply to agricultural pump sets",
+    "current_application_url": "https://www.tangedco.gov.in/",
+    "current_source_url": "https://www.tangedco.gov.in/"
+  },
+  {
+    "scheme_id": "pmmsy-group-accident-insurance",
+    "scheme_name": "Pradhan Mantri Matsya Sampada Yojana — Group Accident Insurance Scheme for fishers",
+    "current_application_url": "https://pmmsy.dof.gov.in/",
+    "current_source_url": "https://cms.tn.gov.in/cms_migrated/document/docfiles/fisheries_e_pn_2026_27.pdf"
+  },
+  {
+    "scheme_id": "pmmvy-maternity-benefit",
+    "scheme_name": "Pradhan Mantri Matru Vandana Yojana",
+    "current_application_url": "https://pmmvy.wcd.gov.in/",
+    "current_source_url": "https://pmmvy.wcd.gov.in/"
+  },
+  {
+    "scheme_id": "tn-pre-matric-scholarship-bc-mbc",
+    "scheme_name": "Pre-Matric Scholarship for BC/MBC/DNC students (Tamil Nadu)",
+    "current_application_url": "https://umis.tn.gov.in/",
+    "current_source_url": "https://www.tn.gov.in/scheme_details.php?id=NjYy"
+  },
+  {
+    "scheme_id": "tn-free-school-kit",
+    "scheme_name": "Free textbooks, notebooks, uniforms, footwear and school kit (Tamil Nadu)",
+    "current_application_url": "https://www.tntextbooks.in/",
+    "current_source_url": "https://www.thehindu.com/news/cities/Coimbatore/textbooks-welfare-materials-sent-to-schools-in-erode-ahead-of-reopening/article70977702.ece"
+  },
+  {
+    "scheme_id": "tn-post-matric-scholarship-bc-mbc",
+    "scheme_name": "Post-Matric Scholarship for BC/MBC/DNC students (Tamil Nadu)",
+    "current_application_url": "https://umis.tn.gov.in/",
+    "current_source_url": "https://bcw.tn.gov.in/sub_page/8"
+  },
+  {
+    "scheme_id": "e-shram-registration",
+    "scheme_name": "e-Shram — National Database of Unorganised Workers",
+    "current_application_url": "https://eshram.gov.in/",
+    "current_source_url": "https://eshram.gov.in/"
+  },
+  {
+    "scheme_id": "pm-shram-yogi-maan-dhan",
+    "scheme_name": "Pradhan Mantri Shram Yogi Maan-dhan",
+    "current_application_url": "https://labour.gov.in/pmsym",
+    "current_source_url": "https://labour.gov.in/pmsym"
+  },
+  {
+    "scheme_id": "atal-pension-yojana",
+    "scheme_name": "Atal Pension Yojana",
+    "current_application_url": "https://www.pfrda.org.in/",
+    "current_source_url": "https://www.pfrda.org.in/"
+  },
+  {
+    "scheme_id": "pmjjby-life-insurance",
+    "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+    "current_application_url": "https://www.jansuraksha.gov.in/",
+    "current_source_url": "https://www.jansuraksha.gov.in/"
+  },
+  {
+    "scheme_id": "pmsby-accident-insurance",
+    "scheme_name": "Pradhan Mantri Suraksha Bima Yojana",
+    "current_application_url": "https://www.jansuraksha.gov.in/",
+    "current_source_url": "https://www.jansuraksha.gov.in/"
+  },
+  {
+    "scheme_id": "kisan-credit-card",
+    "scheme_name": "Kisan Credit Card",
+    "current_application_url": "https://www.nabard.org/",
+    "current_source_url": "https://www.nabard.org/"
+  },
+  {
+    "scheme_id": "pradhan-mantri-mudra-yojana",
+    "scheme_name": "Pradhan Mantri Mudra Yojana",
+    "current_application_url": "https://www.mudra.org.in/",
+    "current_source_url": "https://www.mudra.org.in/"
+  },
+  {
+    "scheme_id": "pmegp-prime-minister-employment-generation",
+    "scheme_name": "Prime Minister's Employment Generation Programme",
+    "current_application_url": "https://www.kviconline.gov.in/pmegpeportal/pmegphome/index.jsp",
+    "current_source_url": "https://www.kviconline.gov.in/pmegpeportal/pmegphome/index.jsp"
+  },
+  {
+    "scheme_id": "uyegp-unemployed-youth-employment-generation",
+    "scheme_name": "Unemployed Youth Employment Generation Programme",
+    "current_application_url": "https://www.tn.gov.in/scheme_details.php?id=NjY3",
+    "current_source_url": "https://www.tn.gov.in/scheme_details.php?id=NjY3"
+  },
+  {
+    "scheme_id": "pm-surya-ghar-free-electricity",
+    "scheme_name": "PM Surya Ghar: Muft Bijli Yojana",
+    "current_application_url": "https://pmsuryaghar.gov.in/",
+    "current_source_url": "https://pmsuryaghar.gov.in/"
+  },
+  {
+    "scheme_id": "jal-jeevan-mission-har-ghar-jal",
+    "scheme_name": "Jal Jeevan Mission — Har Ghar Jal",
+    "current_application_url": "https://jaljeevanmission.gov.in/",
+    "current_source_url": "https://jaljeevanmission.gov.in/"
+  },
+  {
+    "scheme_id": "swachh-bharat-mission-gramin-urban",
+    "scheme_name": "Swachh Bharat Mission — Gramin and Urban",
+    "current_application_url": "https://swachhbharatmission.gov.in/",
+    "current_source_url": "https://swachhbharatmission.gov.in/"
+  },
+  {
+    "scheme_id": "tn-free-dhoti-saree-distribution",
+    "scheme_name": "Free Dhoti and Saree Distribution Scheme",
+    "current_application_url": "https://www.tn.gov.in/department/32",
+    "current_source_url": "https://www.tn.gov.in/department/32"
+  },
+  {
+    "scheme_id": "assistive-devices-adip-and-tn",
+    "scheme_name": "Assistive devices for persons with disabilities — ADIP (central) and Tamil Nadu free aids and appliances",
+    "current_application_url": "https://adip.depwd.gov.in/",
+    "current_source_url": "https://depwd.gov.in/en/adip-scheme/"
+  },
+  {
+    "scheme_id": "nfsa-pmgkay-free-foodgrain",
+    "scheme_name": "National Food Security Act entitlements delivered free — PM Garib Kalyan Anna Yojana",
+    "current_application_url": "https://nfsa.gov.in/",
+    "current_source_url": "https://nfsa.gov.in/pmgkay"
+  },
+  {
+    "scheme_id": "day-nrlm-rural-livelihoods-tn",
+    "scheme_name": "Deendayal Antyodaya Yojana — National Rural Livelihoods Mission (Tamil Nadu State Rural Livelihoods Mission)",
+    "current_application_url": "https://www.tnrd.tn.gov.in/",
+    "current_source_url": "https://www.rbi.org.in/"
+  },
+  {
+    "scheme_id": "mission-poshan-2-saksham-anganwadi",
+    "scheme_name": "Mission Saksham Anganwadi and Poshan 2.0",
+    "current_application_url": "https://wcd.nic.in/",
+    "current_source_url": "https://cdnbbsr.s3waas.gov.in/s34c144c47ecba6f8318128703ca9e2601/uploads/2024/12/202412111663461918.pdf"
+  },
+  {
+    "scheme_id": "tn-fishermen-welfare-board",
+    "scheme_name": "Tamil Nadu Fishermen Welfare Board",
+    "current_application_url": "https://www.fisheries.tn.gov.in/WelfareBoard",
+    "current_source_url": "https://www.fisheries.tn.gov.in/WelfareBoard"
+  },
+  {
+    "scheme_id": "tn-fisheries-ban-period-relief",
+    "scheme_name": "Fisheries ban period relief assistance and lean season allowance",
+    "current_application_url": "https://www.fisheries.tn.gov.in/",
+    "current_source_url": "https://cms.tn.gov.in/cms_migrated/document/docfiles/fisheries_e_pn_2026_27.pdf"
+  },
+  {
+    "scheme_id": "tn-street-vending-workers-welfare-board",
+    "scheme_name": "Tamil Nadu Street Vending and Shops and Establishments Workers Welfare Board",
+    "current_application_url": "https://tnuwwb.tn.gov.in/applications/natureofwork",
+    "current_source_url": "https://www.indiacode.nic.in/handle/123456789/13158?view_type=browse"
+  },
+  {
+    "scheme_id": "tn-powerloom-modernisation",
+    "scheme_name": "Tamil Nadu powerloom modernisation scheme — capital subsidy to convert to shuttleless rapier looms",
+    "current_application_url": "https://tnhandlooms.tn.gov.in/pms",
+    "current_source_url": "https://www.thehindu.com/news/cities/Madurai/subsidy-to-be-given-for-modernisation-of-powerlooms-in-virudhunagar-district/article70422484.ece"
+  },
+  {
+    "scheme_id": "sdat-sports-incentives",
+    "scheme_name": "Tamil Nadu sports incentives — Olympic medal cash awards, elite athlete scholarships and the Dream Olympics programme",
+    "current_application_url": "https://www.sdat.tn.gov.in/",
+    "current_source_url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-to-set-up-talent-research-wing-to-groom-future-olympic-champions/article71360844.ece"
+  },
+  {
+    "scheme_id": "nasha-mukt-bharat-abhiyan",
+    "scheme_name": "Nasha Mukt Bharat Abhiyaan — drug demand reduction, de-addiction treatment and the 14446 helpline",
+    "current_application_url": "https://socialjustice.gov.in/",
+    "current_source_url": "https://www.publicnow.com/view/492F8C77C19B626CE195375AECA94423009D5046?1775044214="
+  },
+  {
+    "scheme_id": "nai-manzil-minority-education",
+    "scheme_name": "Nai Manzil — open school certification and skills training for minority youth who dropped out",
+    "current_application_url": "https://www.minorityaffairs.gov.in/",
+    "current_source_url": "http://andssw1.and.nic.in/socialwelfare/pdf/NaiManzil.pdf"
+  },
+  {
+    "scheme_id": "pm-dhan-dhaanya-krishi-yojana",
+    "scheme_name": "PM Dhan-Dhaanya Krishi Yojana — saturation of 100 agricultural districts through convergence",
+    "current_application_url": "https://agriwelfare.gov.in/",
+    "current_source_url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=154909&ModuleId=3&reg=48&lang=2"
+  },
+  {
+    "scheme_id": "pmfme-micro-food-processing",
+    "scheme_name": "PM Formalisation of Micro Food Processing Enterprises — 35% credit-linked subsidy up to ₹10 lakh",
+    "current_application_url": "https://pmfme.mofpi.gov.in/",
+    "current_source_url": "https://www.mofpi.gov.in/schemes/pmfme"
+  },
+  {
+    "scheme_id": "nlm-livestock-insurance",
+    "scheme_name": "Livestock insurance under the National Livestock Mission — 15% of the premium paid by the farmer",
+    "current_application_url": "https://dahd.gov.in/",
+    "current_source_url": "https://www.dahd.gov.in/static/uploads/2026/04/646d8392917491a43e1ce4686613d661.pdf"
+  },
+  {
+    "scheme_id": "samarth-textile-skilling",
+    "scheme_name": "SAMARTH — skill training and placement in the textile value chain",
+    "current_application_url": "https://texmin.gov.in/",
+    "current_source_url": "https://www.texmin.gov.in/static/uploads/2026/05/5c48e80d2180ca3194b9e9b01340696d.pdf"
+  },
+  {
+    "scheme_id": "khelo-india-athlete-scholarship",
+    "scheme_name": "Khelo India Athlete scholarship — ₹6.28 lakh a year for selected young athletes",
+    "current_application_url": "https://kheloindia.gov.in/",
+    "current_source_url": "https://athleticsindia.com/indian-sports-scholarships-government-schemes-2026/"
+  },
+  {
+    "scheme_id": "smam-farm-mechanisation",
+    "scheme_name": "Sub-Mission on Agricultural Mechanization — 40% to 50% subsidy on farm machines and custom hiring centres",
+    "current_application_url": "https://agrimachinery.nic.in/",
+    "current_source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2282697&reg=48&lang=1"
+  },
+  {
+    "scheme_id": "pmksy-pdmc-micro-irrigation",
+    "scheme_name": "Per Drop More Crop — 55% or 45% subsidy on drip and sprinkler irrigation up to five hectares",
+    "current_application_url": "https://pmksy.gov.in/",
+    "current_source_url": "https://cdp.nhb.gov.in/cdp_docs/PDMC%20guidlines.pdf"
+  },
+  {
+    "scheme_id": "silk-samagra-2",
+    "scheme_name": "Silk Samagra-2 — sericulture plantation, rearing sheds, reeling units and training",
+    "current_application_url": "https://csb.gov.in/",
+    "current_source_url": "https://www.texmin.gov.in/static/uploads/2026/05/5c48e80d2180ca3194b9e9b01340696d.pdf"
+  },
+  {
+    "scheme_id": "aif-agriculture-infrastructure-fund",
+    "scheme_name": "Agriculture Infrastructure Fund — loans up to ₹2 crore with 3% interest subvention and a credit guarantee",
+    "current_application_url": "https://agriinfra.dac.gov.in/",
+    "current_source_url": "https://agriinfra.dac.gov.in/"
+  },
+  {
+    "scheme_id": "fra-forest-rights-tn",
+    "scheme_name": "Forest Rights Act in Tamil Nadu — individual and community forest rights titles",
+    "current_application_url": "https://tribal.nic.in/",
+    "current_source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336824&reg=48&lang=2"
+  },
+  {
+    "scheme_id": "tanseed-startup-grant",
+    "scheme_name": "TANSEED — equity-free seed grant of up to ₹10 lakh for Tamil Nadu start-ups",
+    "current_application_url": "https://startuptn.in/tanseed",
+    "current_source_url": "https://villgro.startuptn.in/assets/pdf/TANSEED-Challenge-Guidelines.pdf"
+  },
+  {
+    "scheme_id": "cgtmse-credit-guarantee",
+    "scheme_name": "Credit Guarantee Fund Trust for Micro and Small Enterprises — collateral-free loans up to ₹10 crore",
+    "current_application_url": "https://www.cgtmse.in/",
+    "current_source_url": "https://www.cgtmse.in/Home/VS/96"
+  },
+  {
+    "scheme_id": "bbbp-tamil-nadu",
+    "scheme_name": "Beti Bachao Beti Padhao — district programme on the girl child",
+    "current_application_url": "https://wcd.nic.in/",
+    "current_source_url": "https://www.scribd.com/document/625919935/Beti-Bachao-Beti-Padao-English"
+  },
+  {
+    "scheme_id": "dgr-exservicemen-resettlement",
+    "scheme_name": "Directorate General Resettlement — sponsored security agencies, retail outlets and other self-employment schemes for ex-servicemen",
+    "current_application_url": "https://dgrindia.gov.in/",
+    "current_source_url": "https://www.staffnews.in/2026/03/resettlement-and-employment-of-ex-servicemen.html"
+  },
+  {
+    "scheme_id": "samagra-shiksha-tn",
+    "scheme_name": "Samagra Shiksha in Tamil Nadu — the centre's school education programme and its funding dispute",
+    "current_application_url": "https://dsel.education.gov.in/",
+    "current_source_url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Jul/17/samagra-shiksha-fund-allocation-to-tamil-nadu-dips-for-second-year"
+  },
+  {
+    "scheme_id": "tnsdc-skill-training",
+    "scheme_name": "Tamil Nadu Skill Development Corporation — free short-term skill training with a ₹100 a day transport allowance",
+    "current_application_url": "https://www.tnskill.tn.gov.in/",
+    "current_source_url": "https://dte.tn.gov.in/short-term-skill-training"
+  },
+  {
+    "scheme_id": "annal-ambedkar-overseas-scholarship",
+    "scheme_name": "Annal Ambedkar Overseas Higher Education Scholarship — up to ₹36 lakh to study abroad",
+    "current_application_url": "https://tnadw.tn.gov.in/overseas_scheme/en",
+    "current_source_url": "https://tnadw.tn.gov.in/overseas_scheme/en"
+  },
+  {
+    "scheme_id": "tn-unorganised-boards-palm-fire-pottery",
+    "scheme_name": "Tamil Nadu's occupation-specific unorganised workers boards — palm tree, fireworks and match, handicraft, footwear and tannery, tailoring, hairdressing and washers",
+    "current_application_url": "https://tnuwwb.tn.gov.in/",
+    "current_source_url": "https://tnuwwb.tn.gov.in/applications/natureofwork"
+  },
+  {
+    "scheme_id": "tn-msme-capital-subsidy",
+    "scheme_name": "Tamil Nadu MSME capital subsidy — 25% of plant and machinery, up to ₹1.5 crore",
+    "current_application_url": "https://tnswp.com/DIGIGOV/TN-pages/msme-tnswp.jsp?pagedisp=static",
+    "current_source_url": "https://tnswp.com/DIGIGOV/TN-pages/msme-tnswp.jsp?pagedisp=static"
+  },
+  {
+    "scheme_id": "tn-victim-compensation-scheme",
+    "scheme_name": "Tamil Nadu Victim Compensation Scheme — ₹4 lakh to ₹10 lakh for loss of life, rape, acid attack and injury",
+    "current_application_url": "https://tnlsa.tn.gov.in/",
+    "current_source_url": "https://thc.nic.in/Central%20Governmental%20Schemes/Tamil%20Nadu%20Victim%20Compensation%20Scheme,%202013.pdf"
+  },
+  {
+    "scheme_id": "tn-pvtg-development",
+    "scheme_name": "Tamil Nadu PVTG development programme — grants for Toda, Kota, Kurumba, Irular, Paniyan and Kattunayakan habitations",
+    "current_application_url": "https://www.tntribalwelfare.tn.gov.in/pvtg.php",
+    "current_source_url": "https://www.tntribalwelfare.tn.gov.in/pvtg.php"
+  },
+  {
+    "scheme_id": "pm-kusum-solar-pumps",
+    "scheme_name": "PM-KUSUM — 60% subsidy on a solar pump or on solarising an existing farm pump",
+    "current_application_url": "https://pmkusum.tn.gov.in/",
+    "current_source_url": "https://www.tristarenergy.in/blog/pm-kusum-tamil-nadu-farmers-solar-income"
+  },
+  {
+    "scheme_id": "tn-new-health-insurance-scheme-2026",
+    "scheme_name": "Tamil Nadu New Health Insurance Scheme, 2026 (government employees and pensioners)",
+    "current_application_url": "https://www.karuvoolam.tn.gov.in/documents/45087/48262/G.O.Ms.No.122+-+NHIS+2026.pdf",
+    "current_source_url": "https://www.karuvoolam.tn.gov.in/documents/45087/48262/G.O.Ms.No.122+-+NHIS+2026.pdf/defc39e5-b100-b071-f5c4-9f9571b512ea"
+  },
+  {
+    "scheme_id": "sdra-ndrf-disaster-relief-norms",
+    "scheme_name": "State Disaster Response Fund relief norms — death, injury, crop and house damage",
+    "current_application_url": "https://www.tn.gov.in/department/16",
+    "current_source_url": "https://dmr.mizoram.gov.in/page/lists-of-sdrf-ndrf-2022-23-to-2025-26"
+  },
+  {
+    "scheme_id": "tn-disability-maintenance-allowance",
+    "scheme_name": "Tamil Nadu maintenance allowance and personal assistance allowance for differently abled persons",
+    "current_application_url": "https://www.scd.tn.gov.in/social_sec_schemes.php",
+    "current_source_url": "https://www.scd.tn.gov.in/social_sec_schemes.php"
+  },
+  {
+    "scheme_id": "tn-unorganised-workers-welfare-boards",
+    "scheme_name": "Tamil Nadu unorganised workers' welfare boards — tailoring, hairdressing, washermen, handicraft, footwear and leather, cooking and catering",
+    "current_application_url": "https://tnuwwb.tn.gov.in/",
+    "current_source_url": "https://tnuwwb.tn.gov.in/"
+  },
+  {
+    "scheme_id": "tn-coop-handloom-weavers-social-security",
+    "scheme_name": "Tamil Nadu Co-operative Handloom Weavers' Old Age Pension, Family Pension and Savings and Security Scheme",
+    "current_application_url": "https://erode.nic.in/handlooms-erode/",
+    "current_source_url": "https://www.tn.gov.in/policynotes"
+  },
+  {
+    "scheme_id": "tn-handloom-powerloom-free-electricity",
+    "scheme_name": "Free electricity supply to handloom and powerloom units",
+    "current_application_url": "https://www.tangedco.gov.in/",
+    "current_source_url": "https://www.tn.gov.in/policynotes"
+  },
+  {
+    "scheme_id": "tn-fisheries-diesel-and-kcc",
+    "scheme_name": "Sales tax exempted diesel supply and Kisan Credit Card for fisherfolk",
+    "current_application_url": "https://www.fisheries.tn.gov.in/TAFCOFED.html",
+    "current_source_url": "https://cms.tn.gov.in/cms_migrated/document/docfiles/fisheries_e_pn_2026_27.pdf"
+  },
+  {
+    "scheme_id": "tahdco-sc-st-land-purchase-subsidy",
+    "scheme_name": "TAHDCO land purchase subsidy for landless Adi Dravidar and Tribal women",
+    "current_application_url": "https://tahdco.com/",
+    "current_source_url": "https://tahdco.com/"
+  },
+  {
+    "scheme_id": "pm-kmy-farmer-pension",
+    "scheme_name": "Pradhan Mantri Kisan Maan-Dhan Yojana",
+    "current_application_url": "https://pmkisan.gov.in/",
+    "current_source_url": "https://pmkisan.gov.in/Documents/PM-KMY%20-%20Operational%20Guidelines.pdf"
+  },
+  {
+    "scheme_id": "stand-up-india-loan",
+    "scheme_name": "Stand-Up India scheme — bank loans for Scheduled Caste, Scheduled Tribe and women entrepreneurs",
+    "current_application_url": "https://www.standupmitra.in/",
+    "current_source_url": "https://www.standupmitra.in/Home/SchemeGuidelines"
+  },
+  {
+    "scheme_id": "pmjdy-jan-dhan-account",
+    "scheme_name": "Pradhan Mantri Jan-Dhan Yojana — basic savings account, RuPay card and overdraft",
+    "current_application_url": "https://pmjdy.gov.in/",
+    "current_source_url": "https://pmjdy.gov.in/scheme"
+  },
+  {
+    "scheme_id": "pmjjby-pmsby-social-security",
+    "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana and Pradhan Mantri Suraksha Bima Yojana",
+    "current_application_url": "https://www.jansuraksha.gov.in/",
+    "current_source_url": "https://financialservices.gov.in/pmjjby"
+  },
+  {
+    "scheme_id": "pre-matric-scholarship-minorities-tn",
+    "scheme_name": "Pre-matric scholarship for minority students, Classes 1 to 10",
+    "current_application_url": "https://bcmbcmw.tn.gov.in/",
+    "current_source_url": "https://bcmbcmw.tn.gov.in/welfschemes_minorities.htm"
+  },
+  {
+    "scheme_id": "rashtriya-vayoshri-yojana",
+    "scheme_name": "Rashtriya Vayoshri Yojana — free physical aids and assisted living devices for senior citizens",
+    "current_application_url": "https://alimco.in/",
+    "current_source_url": "https://alimco.in/WriteReadData/UserFiles/file/Rashtriya%20Vayoshri%20Yojana.pdf"
+  },
+  {
+    "scheme_id": "tn-disability-marriage-assistance",
+    "scheme_name": "Marriage assistance for differently abled persons",
+    "current_application_url": "https://www.scd.tn.gov.in/social_sec_schemes.php",
+    "current_source_url": "https://www.scd.tn.gov.in/social_sec_schemes.php"
+  },
+  {
+    "scheme_id": "tn-disability-unemployment-allowance",
+    "scheme_name": "Unemployment allowance for differently abled persons on the live register",
+    "current_application_url": "https://www.scd.tn.gov.in/social_sec_schemes.php",
+    "current_source_url": "https://www.scd.tn.gov.in/social_sec_schemes.php"
+  },
+  {
+    "scheme_id": "tn-disability-education-fee-concession",
+    "scheme_name": "Tuition fee concession and education assistance for differently abled students",
+    "current_application_url": "https://www.scd.tn.gov.in/",
+    "current_source_url": "https://www.scd.tn.gov.in/social_sec_schemes.php"
+  },
+  {
+    "scheme_id": "tn-free-land-assignment-landless",
+    "scheme_name": "Assignment of government land free of land value to landless poor families",
+    "current_application_url": "https://www.tn.gov.in/department/16",
+    "current_source_url": "https://tahdco.com/"
+  },
+  {
+    "scheme_id": "tnrtp-vazhndhu-kattuvom",
+    "scheme_name": "Tamil Nadu Rural Transformation Project (Vazhndhu Kattuvom) — rural enterprise support and finance",
+    "current_application_url": "https://www.vkp-tnrtp.org/",
+    "current_source_url": "https://documents1.worldbank.org/curated/en/099070925030051685/pdf/P508565-51de0071-8616-42a8-9488-df8a8aa24139.pdf"
+  },
+  {
+    "scheme_id": "needs-new-entrepreneur-enterprise-development",
+    "scheme_name": "New Entrepreneur cum Enterprise Development Scheme (NEEDS)",
+    "current_application_url": "https://msmeonline.tn.gov.in/needs/needs_desc.php",
+    "current_source_url": "https://www.msmetamilnadu.tn.gov.in/needs.php"
+  },
+  {
+    "scheme_id": "eps-1995-pension",
+    "scheme_name": "Employees' Pension Scheme, 1995 — monthly pension, widow pension and children's pension",
+    "current_application_url": "https://www.epfindia.gov.in/",
+    "current_source_url": "https://www.epfindia.gov.in/"
+  },
+  {
+    "scheme_id": "pahal-dbtl-lpg-subsidy",
+    "scheme_name": "PAHAL / DBTL — direct benefit transfer of the LPG subsidy",
+    "current_application_url": "https://www.mylpg.in/",
+    "current_source_url": "https://mylpghub.in/lpg-subsidy-eligibility/"
+  },
+  {
+    "scheme_id": "pm-daksh-skill-training",
+    "scheme_name": "PM-DAKSH — free skill training for Scheduled Castes, OBCs, EWS, DNT and sanitation workers",
+    "current_application_url": "https://pmdaksh.dosje.gov.in/",
+    "current_source_url": "https://socialjustice.gov.in/schemes/100"
+  },
+  {
+    "scheme_id": "thiran-tamil-nadu-naan-mudhalvan",
+    "scheme_name": "Thiran Tamil Nadu (formerly Naan Mudhalvan) — free employment-linked skill training",
+    "current_application_url": "https://skilldevelopment.tn.gov.in/",
+    "current_source_url": "https://portal.naanmudhalvan.tn.gov.in/pdfs/EOI/2026-27_odd_arts.pdf"
+  },
+  {
+    "scheme_id": "ayushman-bharat-pmjay",
+    "scheme_name": "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana — ₹5 lakh a year of free hospital treatment",
+    "current_application_url": "https://pmjay.gov.in/",
+    "current_source_url": "https://pmjay.gov.in/"
+  },
+  {
+    "scheme_id": "pmkvy-skill-training",
+    "scheme_name": "PMKVY 4.0 — free short-term skill training with certification and placement support",
+    "current_application_url": "https://skillindiadigital.gov.in/",
+    "current_source_url": "https://www.pmkvyofficial.org/"
+  },
+  {
+    "scheme_id": "day-nulm-urban-livelihoods",
+    "scheme_name": "DAY-NULM — urban livelihoods: skill training, self-employment loans, SHG support and shelters for the urban homeless",
+    "current_application_url": "https://nulm.gov.in/",
+    "current_source_url": "https://www.mohua.gov.in/offerings/schemes-and-services/details/deendayal-antyodaya-yojana-national-urban-livelihoods-mission-nulm-3-MDMygTMtQWa"
+  },
+  {
+    "scheme_id": "one-stop-centre-sakhi",
+    "scheme_name": "Sakhi One Stop Centre — integrated support for women facing violence",
+    "current_application_url": "https://wcd.nic.in/schemes/one-stop-centre-scheme-1",
+    "current_source_url": "https://wcd.nic.in/schemes/one-stop-centre-scheme-1"
+  },
+  {
+    "scheme_id": "rwbcis-weather-index-insurance",
+    "scheme_name": "Restructured Weather Based Crop Insurance Scheme — payout when the weather, not the harvest, is measured",
+    "current_application_url": "https://pmfby.gov.in/",
+    "current_source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2304549"
+  },
+  {
+    "scheme_id": "tn-horticulture-subsidy",
+    "scheme_name": "Tamil Nadu horticulture development subsidies — protected cultivation, mulching, farm ponds, integrated farming and micro irrigation",
+    "current_application_url": "https://tnhorticulture.tn.gov.in/",
+    "current_source_url": "https://ranipet.nic.in/horticulture/"
+  },
+  {
+    "scheme_id": "nai-roshni-pm-vikas",
+    "scheme_name": "Nai Roshni — leadership and entrepreneurship training for minority women, now under PM VIKAS",
+    "current_application_url": "https://www.minorityaffairs.gov.in/",
+    "current_source_url": "https://www.omvijayskills.com/assets/ALL%20SCHEME%20GUIDELINES/NYI%20ROSHNI.pdf"
+  },
+  {
+    "scheme_id": "van-dhan-vikas-kendra",
+    "scheme_name": "Van Dhan Vikas Kendra — tribal collectives for minor forest produce value addition",
+    "current_application_url": "https://trifed.tribal.gov.in/en/pmvdy",
+    "current_source_url": "https://trifed.tribal.gov.in/en/pmvdy"
+  },
+  {
+    "scheme_id": "tn-senior-citizen-bus-tokens",
+    "scheme_name": "Free bus travel tokens for senior citizens — Metropolitan Transport Corporation and the state transport corporations",
+    "current_application_url": "https://mtcbus.tn.gov.in/",
+    "current_source_url": "https://mtcbus.tn.gov.in/Home/senior_citizen/18"
+  },
+  {
+    "scheme_id": "naps-apprenticeship",
+    "scheme_name": "National Apprenticeship Promotion Scheme-2 — a stipend, on-the-job training and a certificate with an employer",
+    "current_application_url": "https://www.apprenticeshipindia.gov.in/",
+    "current_source_url": "https://web.umang.gov.in/landing/scheme/detail/national-apprenticeship-promotion-scheme_naps.html"
+  },
+  {
+    "scheme_id": "nstfdc-tribal-credit",
+    "scheme_name": "NSTFDC credit — concessional loans for Scheduled Tribe individuals, self-help groups and students",
+    "current_application_url": "https://www.nstfdc.tribal.gov.in/",
+    "current_source_url": "https://www.tn.gov.in/"
+  },
+  {
+    "scheme_id": "tamco-nmdfc-minority-credit",
+    "scheme_name": "TAMCO and NMDFC credit — concessional term, artisan, micro credit and education loans for minority communities",
+    "current_application_url": "https://bcmbcmw.tn.gov.in/tamco.htm",
+    "current_source_url": "https://bcmbcmw.tn.gov.in/tamco.htm"
+  },
+  {
+    "scheme_id": "tn-exservicemen-welfare",
+    "scheme_name": "Tamil Nadu ex-servicemen welfare — monthly assistance, penury and marriage grants, and the Ex-servicemen Contributory Health Scheme",
+    "current_application_url": "https://exwel.tn.gov.in/",
+    "current_source_url": "https://sainikkalyan.rajasthan.gov.in/content/dam/doitassests/sainikwelfare/pdf/echs.doc.pdf"
+  },
+  {
+    "scheme_id": "pm-janman-pvtg",
+    "scheme_name": "PM-JANMAN — saturation of basic facilities for Particularly Vulnerable Tribal Groups",
+    "current_application_url": "https://tribal.gov.in/",
+    "current_source_url": "https://adiprasaran.tribal.gov.in/pm-janman01/janman_Download/PM-JANMAN-Operational%20Guidelines.pdf"
+  },
+  {
+    "scheme_id": "tn-fisheries-housing",
+    "scheme_name": "Fishermen housing — a pucca house for fishing households",
+    "current_application_url": "https://www.fisheries.tn.gov.in/WelfareSchemes",
+    "current_source_url": "https://www.fisheries.tn.gov.in/WelfareSchemes"
+  },
+  {
+    "scheme_id": "innuyir-kappom-48",
+    "scheme_name": "Innuyir Kappom — Nammai Kaakkum 48: cashless treatment for the first 48 hours after a road accident",
+    "current_application_url": "https://tnhsp.org/",
+    "current_source_url": "https://tnhsp.org/images/GO/G.O._(D)_No.1110_Innuyir_Kappom-_Nammai_Kakkum_48_Extended_the_scheme_under_assurance_mode_for_policy_Year_2025-2027_1769602025.pdf"
+  },
+  {
+    "scheme_id": "makkalai-thedi-maruthuvam",
+    "scheme_name": "Makkalai Thedi Maruthuvam — screening and medicines brought to the doorstep",
+    "current_application_url": "https://nhm.tn.gov.in/makkal-thedi-maruthuvam/",
+    "current_source_url": "https://nhm.tn.gov.in/makkal-thedi-maruthuvam/"
+  },
+  {
+    "scheme_id": "kalaignarin-kanavu-illam",
+    "scheme_name": "Kalaignarin Kanavu Illam — ₹3.5 lakh to replace a hut with a permanent house",
+    "current_application_url": "https://tnrd.tn.gov.in/",
+    "current_source_url": "https://tnrd.tn.gov.in/rdweb_newsite/project/reports/Public/public_page_table_content_details_view.php?tabular_content_id=MjY5&page_id=Ng%3D%3D"
+  },
+  {
+    "scheme_id": "tnuhdb-urban-tenements",
+    "scheme_name": "Tamil Nadu Urban Habitat Development Board — new and rebuilt tenements for slum households",
+    "current_application_url": "https://tnuhdb.tn.gov.in/",
+    "current_source_url": "https://realty.economictimes.indiatimes.com/news/residential/tamil-nadu-approves-6157-new-tenements-in-nine-chennai-locations/125322267"
+  },
+  {
+    "scheme_id": "tn-millet-mission",
+    "scheme_name": "Tamil Nadu Millet Mission — subsidies and market support for millet farmers",
+    "current_application_url": "https://www.tn.gov.in/scheme/data_view/",
+    "current_source_url": "https://erode.nic.in/departments/agriculture/"
+  },
+  {
+    "scheme_id": "malaivazh-uzhavar-munnetra-thittam",
+    "scheme_name": "Malaivazh Uzhavar Munnetra Thittam — a development package for hill farmers",
+    "current_application_url": "https://www.tn.gov.in/scheme/data_view/",
+    "current_source_url": "https://tamildigitallibrary.in/assets/docs/uploads/catalogue_article_file/DOC/upload/2025/03/TVA_BOK_0065881_Tamil_Nadu_Agriculture_Budget_2025-26.pdf"
+  },
+  {
+    "scheme_id": "kaviadp-village-agriculture",
+    "scheme_name": "Kalaignarin Anaithu Grama Orunginaindha Velan Valarchi Thittam — integrated agriculture development for every village",
+    "current_application_url": "https://www.tn.gov.in/scheme/data_view/",
+    "current_source_url": "https://www.dtnext.in/news/tamilnadu/tamil-nadu-rs-270-crore-final-phase-of-kalaignars-agri-plan-to-cover-2338-villages-838358"
+  },
+  {
+    "scheme_id": "illam-thedi-kalvi",
+    "scheme_name": "Illam Thedi Kalvi — evening classes in the neighbourhood for primary schoolchildren",
+    "current_application_url": "https://illamthedikalvi.tnschools.gov.in/",
+    "current_source_url": "https://www.scribd.com/document/888003056/schedu-e-pn-2025-26"
+  },
+  {
+    "scheme_id": "tansi-sidco-shed-allotment",
+    "scheme_name": "TANSIDCO industrial plots, work sheds and plug-and-play modules — allotment, tiny plots for micro enterprises and reservation for women, SC/ST and ex-servicemen",
+    "current_application_url": "https://www.tansidco.tn.gov.in/allotment-policy.php",
+    "current_source_url": "https://www.tansidco.tn.gov.in/allotment-policy.php"
+  },
+  {
+    "scheme_id": "tiic-concessional-loans",
+    "scheme_name": "TIIC term loans — the 9.95% prime lending rate, the Vetri Magalir women's enterprise loan and the startup Proto and Propel loans",
+    "current_application_url": "https://www.tiic.org/",
+    "current_source_url": "https://www.tiic.org/"
+  },
+  {
+    "scheme_id": "poompuhar-handicrafts",
+    "scheme_name": "Poompuhar (Tamil Nadu Handicrafts Development Corporation) — artisan training with a ₹7,500 stipend, free tool kits, common facility centres and a marketing channel",
+    "current_application_url": "https://tnhdc.poompuhar.com/",
+    "current_source_url": "https://tnhdc.poompuhar.com/welcome/schemes/"
+  },
+  {
+    "scheme_id": "tangedco-domestic-subsidy-heads",
+    "scheme_name": "Domestic electricity tariff subsidy — 200 free units a bi-monthly cycle for households using up to 500 units, on the Tamil Nadu Power Distribution Corporation's LT-IA domestic tariff",
+    "current_application_url": "https://www.tnebnet.org/",
+    "current_source_url": "https://tnerc.tn.gov.in/Orders/files/TO-Order%20No%20270520261449.pdf"
+  },
+  {
+    "scheme_id": "tufidco-urban-infrastructure",
+    "scheme_name": "TUFIDCO urban infrastructure finance — nodal and fund management agency for the Kalaignar Nagarpura Membattu Thittam and the Chief Minister's Integrated Urban Development Mission",
+    "current_application_url": "http://tufidco.in/",
+    "current_source_url": "http://tufidco.in/Downloads/Loan%20&%20Investment%20Policy_TUFIDCO.pdf"
+  },
+  {
+    "scheme_id": "inspire-she-scholarship",
+    "scheme_name": "INSPIRE Scholarship for Higher Education — ₹80,000 a year to the top 1% of Class XII in basic and natural sciences, from the Department of Science and Technology",
+    "current_application_url": "https://www.online-inspire.gov.in/",
+    "current_source_url": "https://www.online-inspire.gov.in/Content/SHEFAQs.pdf"
+  },
+  {
+    "scheme_id": "nbhm-beekeeping-honey",
+    "scheme_name": "National Beekeeping and Honey Mission — 50% assistance for individual beekeepers, 75% for groups and 90% in north-eastern and Himalayan states, on a unit of at least 50 bee colonies",
+    "current_application_url": "https://nbb.gov.in/",
+    "current_source_url": "https://www.bighaat.com/kisan-vedika/blogs/national-beekeeping-and-honey-mission-subsidy-and-how-to-apply"
+  },
+  {
+    "scheme_id": "midh-horticulture-mission",
+    "scheme_name": "Mission for Integrated Development of Horticulture — 40% assistance in general areas and 50% in special areas on new orchards, protected cultivation, nurseries and post-harvest infrastructure, on fixed cost norms rather than actual bills",
+    "current_application_url": "https://midh.gov.in/",
+    "current_source_url": "https://www.katyayaniorganics.com/blog/midh-mission-for-integrated-development-of-horticulture"
+  },
+  {
+    "scheme_id": "nfsm-food-security-mission",
+    "scheme_name": "National Food Security and Nutrition Mission — 50% seed subsidy, free minikits and ₹9,000 to ₹15,000 per hectare cluster demonstrations for rice, wheat, pulses, coarse cereals and nutri-cereals in notified districts",
+    "current_application_url": "https://nfsm.gov.in/",
+    "current_source_url": "https://krishicenter.com/2026/11/11/nfsm-nfsnm-seed-minikits-demonstrations-guide/"
+  },
+  {
+    "scheme_id": "soil-health-card-pkvy",
+    "scheme_name": "Soil Health Card scheme with Paramparagat Krishi Vikas Yojana organic clusters — a free soil test and nutrient recommendation once every two years, and ₹31,500 per hectare over three years for a group converting to certified organic farming",
+    "current_application_url": "https://soilhealth.dac.gov.in/",
+    "current_source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2099756&reg=48&lang=2"
+  },
+  {
+    "scheme_id": "abdm-abha-health-account",
+    "scheme_name": "Ayushman Bharat Digital Mission — a free 14-digit ABHA health account, 95.73 crore created nationally and 2.54 crore in Tamil Nadu, giving consent-based digital access to prescriptions, laboratory reports and scans",
+    "current_application_url": "https://abha.abdm.gov.in/",
+    "current_source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2091_MtBfWs.pdf"
+  },
+  {
+    "scheme_id": "nikshay-poshan-yojana",
+    "scheme_name": "Ni-kshay Poshan Yojana — ₹1,000 a month for every notified tuberculosis patient for the whole duration of treatment, with no income test and no separate application",
+    "current_application_url": "https://nikshay.in/",
+    "current_source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2189415&reg=48&lang=2"
+  },
+  {
+    "scheme_id": "pm-internship-scheme-ncs",
+    "scheme_name": "Prime Minister's Internship Scheme with the National Career Service — ₹9,000 a month for a 6 or 9 month internship in a company, for young people aged 18 to 25 whose family income is up to ₹12 lakh, plus a permanent free job and career portal",
+    "current_application_url": "https://pminternship.mca.gov.in/",
+    "current_source_url": "https://asuraa.in/blog/pm-internship-scheme-guide"
+  },
+  {
+    "scheme_id": "tn-highways-land-acquisition-and-road-safety",
+    "scheme_name": "Tamil Nadu Highways land acquisition and road-safety programmes — compensation under the revived State Highways Act with RFCTLARR schedules; no general award deadline or interest rate asserted",
+    "current_application_url": "https://www.tn.gov.in/department/36",
+    "current_source_url": "https://www.indiacode.nic.in/handle/123456789/7896"
+  },
+  {
+    "scheme_id": "tn-tourism-policy-2023-entrepreneur-incentives",
+    "scheme_name": "Tamil Nadu Tourism Policy 2023 incentives — conditional, category-specific capital, payroll, interest and certification support for approved tourism projects; stated ceilings are not guaranteed grants",
+    "current_application_url": "https://www.tamilnadutourism.tn.gov.in/tourism-policy-2023",
+    "current_source_url": "https://www.tamilnadutourism.tn.gov.in/tourism-policy-2023"
+  },
+  {
+    "scheme_id": "tn-wrd-tank-rehabilitation-and-ayacut",
+    "scheme_name": "Water Resources tank restoration and ayacut water — separates closed TNIAMP (2 December 2025) from phased RRR works and seasonal release orders; no individual cash payment",
+    "current_application_url": "https://www.tn.gov.in/department/24",
+    "current_source_url": "https://www.tn.gov.in/department/24"
+  },
+  {
+    "scheme_id": "tn-agroforestry-patta-land-trees",
+    "scheme_name": "Agroforestry on patta land — free farmer seedlings and separate nursery grants; G.O. 78/2026 revises timber transit permits but creates no blanket felling exemption",
+    "current_application_url": "https://www.tn.gov.in/department/5",
+    "current_source_url": "https://tnhorticulture.tn.gov.in/tnhorticulture/site_uploads/site_pdfs/gos/2026-27-Agroforestry-GO-(125).pdf"
+  },
+  {
+    "scheme_id": "gcc-corporation-school-student-support",
+    "scheme_name": "Greater Chennai Corporation school student support — free uniforms, books, notebooks and sanitary napkins to every student, higher education assistance of ₹45,000 a year for a professional course and ₹7,000 a year for a degree, and free NEET coaching, for a child enrolled in a corporation school",
+    "current_application_url": "https://chennaicorporation.gov.in/gcc/department/education/",
+    "current_source_url": "https://chennaicorporation.gov.in/gcc/department/education/"
+  },
+  {
+    "scheme_id": "chennai-house-site-patta-regularisation",
+    "scheme_name": "Free house site patta for a family that has lived on unobjectionable government poramboke land in Chennai for more than ten years — up to two cents free for a family earning up to ₹5 lakh a year, with the corporation issuing a no objection certificate and the collector issuing the patta",
+    "current_application_url": "https://chennaicorporation.gov.in/gcc/citizen-services/",
+    "current_source_url": "https://www.thehindu.com/news/national/tamil-nadu/families-earning-up-to-3-lakh-a-year-to-get-free-house-site-pattas-in-chennai-tambaram-and-avadi/article69303911.ece"
+  },
+  {
+    "scheme_id": "corporation-cremation-and-burial-charges",
+    "scheme_name": "Cremation and burial charges at corporation facilities — a fixed fee per body at a corporation crematorium, ₹2,000 in Coimbatore, ₹3,450 in Madurai and set by each corporation in Chennai, with the corporation's own gasifier or a private trust operating it",
+    "current_application_url": "https://chennaicorporation.gov.in/gcc/citizen-services/",
+    "current_source_url": "https://timesofindia.indiatimes.com/city/coimbatore/coimbatore-crematoriums-directed-to-collect-only-rs-2000-per-body/articleshow/131802328.cms"
+  },
+  {
+    "scheme_id": "corporation-birth-and-death-registration",
+    "scheme_name": "Birth and death registration at a corporation — a certificate issued free within twenty-one days, for which the corporation may not charge more than the prescribed fee and cannot refuse to register a birth in its area",
+    "current_application_url": "https://chennaicorporation.gov.in/gcc/citizen-services/",
+    "current_source_url": "https://crsorgi.gov.in/web/index.php/auth/aboutRbd"
+  },
+  {
+    "scheme_id": "corporation-urban-primary-health-centres",
+    "scheme_name": "Corporation urban primary health centres — free outpatient care, maternal and child health services and medicines at a corporation-run urban primary health centre, delivered through a network that in Chennai is carrying significant vacancies of doctors and specialists",
+    "current_application_url": "https://chennaicorporation.gov.in/gcc/department/public-health/",
+    "current_source_url": "https://chennaicorporation.gov.in/gcc/department/public-health/"
+  }
+]

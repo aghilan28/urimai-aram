@@ -1,0 +1,2796 @@
+{
+  "catalogue_version": "2.4.1",
+  "schemes": [
+    {
+      "id": "tn-domestic-workers-welfare-board",
+      "identity": {
+        "name_en": "Tamil Nadu Domestic Workers Welfare Board (DOME)",
+        "name_ta": "தமிழ்நாடு வீட்டுப் பணியாளர்கள் நல வாரியம்",
+        "name_ta_source": "OFFICIAL_PUBLISHED",
+        "tamil_display_name_note": null,
+        "original_official_name": "Tamil Nadu Domestic Workers Welfare Board",
+        "alternative_names": [
+          "DOME",
+          "Domestic Work Welfare Board",
+          "வீட்டுப் பணியாளர்கள் நல வாரியம்"
+        ],
+        "acronym": null,
+        "former_names": [],
+        "description_en": "A separately named Tamil Nadu unorganised-workers welfare board for domestic workers, registered through the TNUWWB portal under occupation code DOME.",
+        "overview_en": "The Government of Tamil Nadu names the Domestic Workers Welfare Board separately in its 2025-26 Labour Policy Note. The current TNUWWB portal exposes a separate DOME — Domestic Work occupation code, so this is not just an alias for the general Labour Card. Registration and claims use the shared online portal and are free. The Labour Policy Note places the Domestic Workers Board in the common schedule group “Manual Workers Welfare Board and 17 other boards”; its table reports accident, death, funeral, education, marriage, maternity, spectacles and pension assistance, but no DOME-only schedule or DOME-specific beneficiary totals were found. The current Note gives a ₹1,200 monthly pension and spectacles up to ₹750 in the shared table, while the portal’s static claim table still shows ₹1,000 and ₹500 respectively. A worker should confirm the rate and eligible claim form with the district Assistant Commissioner of Labour before relying on either figure.",
+        "overview_ta": "தமிழ்நாடு அரசு வீட்டுப் பணியாளர்கள் நல வாரியத்தைத் தனியாகப் பட்டியலிடுகிறது. தற்போதைய TNUWWB இணையதளத்தில் வீட்டுப் பணிக்கான DOME குறியீடு தனியாக உள்ளது; பதிவு மற்றும் கோரிக்கைகள் பொதுவான இணையதளத்தில் கட்டணமின்றி செய்யப்படுகின்றன. 2025-26 தொழிலாளர் கொள்கைக் குறிப்பு இந்த வாரியத்தை “கைமுறைத் தொழிலாளர் வாரியம் மற்றும் இதர 17 வாரியங்கள்” என்ற பொதுப் பயன் அட்டவணையில் சேர்க்கிறது. வீட்டுப் பணியாளர் வாரியத்துக்கான தனிப்பட்ட நலத்திட்ட அட்டவணை அல்லது பயனாளர் எண்ணிக்கை கிடைக்கவில்லை. கொள்கைக் குறிப்பில் மாத ஓய்வூதியம் ₹1,200 மற்றும் கண்கண்ணாடிக்கு ₹750 வரை எனக் கூறப்பட்டாலும், இணையதளத்தின் பழைய கோரிக்கை அட்டவணை ₹1,000 மற்றும் ₹500 எனக் காட்டுகிறது. விண்ணப்பிக்கும் முன் மாவட்ட தொழிலாளர் உதவி ஆணையரிடம் தற்போதைய தொகையை உறுதிப்படுத்தவும்."
+      },
+      "jurisdiction": {
+        "level": "TAMIL_NADU",
+        "geographic_applicability": "All of Tamil Nadu",
+        "urban_rural": "BOTH",
+        "tamil_nadu_access_note": null
+      },
+      "classification": {
+        "category": "Employment and Labour",
+        "subcategory": "Domestic worker social security and board registration",
+        "scheme_type": [
+          "SOCIAL_INSURANCE",
+          "REGISTRATION_AND_ENTITLEMENT_GATEWAY",
+          "PENSION",
+          "CASH_TRANSFER"
+        ],
+        "target_beneficiary_groups": [
+          "Domestic workers in Tamil Nadu",
+          "Workers engaged in domestic work under occupation code DOME"
+        ],
+        "operational_status": "OPERATIONAL",
+        "continuing_or_time_limited": "CONTINUING",
+        "parent_scheme": "tn-unorganised-workers-welfare-board",
+        "components": [],
+        "launch_date": null,
+        "rules_year": "Tamil Nadu Labour Policy Note 2025-26; portal checked 2026-12-18"
+      },
+      "description": {
+        "en": "A separately named Tamil Nadu unorganised-workers welfare board for domestic workers, registered through the TNUWWB portal under occupation code DOME.",
+        "ta": "தமிழ்நாடு அரசு வீட்டுப் பணியாளர்கள் நல வாரியத்தைத் தனியாகப் பட்டியலிடுகிறது. தற்போதைய TNUWWB இணையதளத்தில் வீட்டுப் பணிக்கான DOME குறியீடு தனியாக உள்ளது; பதிவு மற்றும் கோரிக்கைகள் பொதுவான இணையதளத்தில் கட்டணமின்றி செய்யப்படுகின்றன. 2025-26 தொழிலாளர் கொள்கைக் குறிப்பு இந்த வாரியத்தை “கைமுறைத் தொழிலாளர் வாரியம் மற்றும் இதர 17 வாரியங்கள்” என்ற பொதுப் பயன் அட்டவணையில் சேர்க்கிறது. வீட்டுப் பணியாளர் வாரியத்துக்கான தனிப்பட்ட நலத்திட்ட அட்டவணை அல்லது பயனாளர் எண்ணிக்கை கிடைக்கவில்லை. கொள்கைக் குறிப்பில் மாத ஓய்வூதியம் ₹1,200 மற்றும் கண்கண்ணாடிக்கு ₹750 வரை எனக் கூறப்பட்டாலும், இணையதளத்தின் பழைய கோரிக்கை அட்டவணை ₹1,000 மற்றும் ₹500 எனக் காட்டுகிறது. விண்ணப்பிக்கும் முன் மாவட்ட தொழிலாளர் உதவி ஆணையரிடம் தற்போதைய தொகையை உறுதிப்படுத்தவும்.",
+        "ta_name_source": "OFFICIAL_PUBLISHED",
+        "translation_review_required": true
+      },
+      "benefits": {
+        "summary_en": "Free registration in the DOME category provides access to the common welfare-board claim system. The latest Labour Policy Note groups Domestic Workers with the Manual Workers Board and 17 other boards; the shared schedule lists accident relief, natural death, funeral, education, marriage, maternity, spectacles and monthly pension. DOME-specific amounts are not published separately.",
+        "summary_ta": "DOME வகையில் கட்டணமில்லா பதிவு; பொதுவான நலவாரிய உதவிகளுக்கான கோரிக்கை வாயில். தற்போதைய கொள்கைக் குறிப்பு வீட்டுப் பணியாளர் வாரியத்தை கைமுறைத் தொழிலாளர் வாரியம் மற்றும் இதர 17 வாரியங்களுடன் பொதுவாகக் குழுவாக்குகிறது. தனி DOME தொகைகள் வெளியிடப்படவில்லை.",
+        "amounts": [
+          {
+            "value": 30000,
+            "currency": "INR",
+            "amount_display": "Natural death assistance in shared Manual + 17 boards table; not separately stated for DOME",
+            "period": "PER_EVENT",
+            "as_of": null,
+            "fact_status": "PARTIALLY_VERIFIED"
+          },
+          {
+            "value": 5000,
+            "currency": "INR",
+            "amount_display": "Funeral assistance in shared schedule; not separately stated for DOME",
+            "period": "PER_EVENT",
+            "as_of": null,
+            "fact_status": "PARTIALLY_VERIFIED"
+          },
+          {
+            "value": 6000,
+            "currency": "INR",
+            "amount_display": "Maternity assistance in shared schedule; not separately stated for DOME",
+            "period": "PER_EVENT",
+            "as_of": null,
+            "fact_status": "PARTIALLY_VERIFIED"
+          },
+          {
+            "value": 1200,
+            "currency": "INR",
+            "amount_display": "Monthly pension in 2025-26 Policy Note shared schedule; static portal table says ₹1,000",
+            "period": "MONTHLY",
+            "as_of": null,
+            "fact_status": "PARTIALLY_VERIFIED"
+          }
+        ],
+        "benefit_components": [
+          {
+            "component": "Accidental death relief",
+            "amount_value": null,
+            "amount_display": "₹1,25,000 in the shared Manual Board + 17 boards column; the Policy Note lists a separate ₹2,00,000 exception for the Fire and Match Board. Domestic Board is not separately listed.",
+            "frequency": "PER_EVENT",
+            "conditions": "Only if DOME is treated under the shared 18-board schedule; confirm current claim category.",
+            "fact_status": "PARTIALLY_VERIFIED"
+          },
+          {
+            "component": "Natural death and funeral",
+            "amount_value": null,
+            "amount_display": "₹30,000 natural-death assistance and ₹5,000 funeral expenses in the shared group schedule.",
+            "frequency": "PER_EVENT",
+            "conditions": "Registered member; current claim documents and nominee rules apply.",
+            "fact_status": "PARTIALLY_VERIFIED"
+          },
+          {
+            "component": "Marriage assistance",
+            "amount_value": null,
+            "amount_display": "₹5,000 for women and ₹3,000 for men in the shared group schedule.",
+            "frequency": "PER_EVENT",
+            "conditions": "The shared board rules include age and family-frequency limits; confirm the DOME form.",
+            "fact_status": "PARTIALLY_VERIFIED"
+          },
+          {
+            "component": "Maternity and miscarriage",
+            "amount_value": null,
+            "amount_display": "₹6,000 maternity assistance and ₹3,000 for miscarriage/medical termination in the shared group schedule.",
+            "frequency": "PER_EVENT",
+            "conditions": "Registered female worker; shared rules limit claims by delivery/incident count.",
+            "fact_status": "PARTIALLY_VERIFIED"
+          },
+          {
+            "component": "Education assistance",
+            "amount_value": null,
+            "amount_display": "Course-specific assistance from ₹1,000 for school levels to higher amounts for eligible college/professional courses in the shared group table; DOME amounts are not separately itemized.",
+            "frequency": "ANNUAL",
+            "conditions": "Child of registered worker; current course, hostel and age conditions apply.",
+            "fact_status": "PARTIALLY_VERIFIED"
+          },
+          {
+            "component": "Spectacles",
+            "amount_value": null,
+            "amount_display": "Up to ₹750 in the 2025-26 Policy Note; TNUWWB static claim table still says up to ₹500.",
+            "frequency": "PER_EVENT",
+            "conditions": "Official sources conflict; confirm before purchase.",
+            "fact_status": "PARTIALLY_VERIFIED"
+          },
+          {
+            "component": "Pension / disability pension",
+            "amount_value": null,
+            "amount_display": "₹1,200 per month in the 2025-26 Policy Note; TNUWWB static claim table still says ₹1,000 per month.",
+            "frequency": "MONTHLY",
+            "conditions": "Generally after age 60 or on qualifying disability; confirm current DOME-specific requirements.",
+            "fact_status": "PARTIALLY_VERIFIED"
+          }
+        ],
+        "proposed_changes": [],
+        "not_provided": [],
+        "important_limitations": [
+          "These amounts come from a common table for the Manual Workers Board and 17 other boards; the Department has not published a DOME-only schedule in the sources reviewed.",
+          "The official TNUWWB claim table is static and gives lower pension and spectacles figures than the 2025-26 Labour Policy Note. Do not present the conflict as resolved.",
+          "The 2024-25 registration and disbursement figures are aggregated across 18 boards; there is no DOME-only count.",
+          "Family pension and the up-to-₹4 lakh housing assistance in the Policy Note are Construction-Board-only and are not attributed to DOME."
+        ],
+        "combinable_with_other_schemes": "No general rule on combining DOME assistance with other schemes was confirmed; ask the district Labour office."
+      },
+      "eligibility": {
+        "summary_en": "A domestic worker using the DOME occupation category in Tamil Nadu, subject to the shared TNUWWB registration rules. The district Labour Department page states the general 18-60 age range and renewal every five years; workers need proof of work and an active registration to claim. Confirm any DOME-specific conditions with the district office.",
+        "summary_ta": "தமிழ்நாட்டில் DOME வீட்டுப் பணி வகையில் ஈடுபட்டு TNUWWB பொதுப் பதிவு விதிகளைப் பூர்த்தி செய்யும் தொழிலாளர். மாவட்ட தொழிலாளர் பக்கம் பொதுவாக 18-60 வயது மற்றும் ஐந்து ஆண்டுகளுக்கு ஒருமுறை புதுப்பித்தலைக் குறிப்பிடுகிறது. DOME-க்கான தனிப்பட்ட நிபந்தனைகளை மாவட்ட அலுவலகத்தில் உறுதிப்படுத்தவும்.",
+        "criteria": [
+          {
+            "criterion": "Domestic work occupation",
+            "requirement_en": "Register under the separate DOME — Domestic Work category on the TNUWWB portal.",
+            "requirement_ta": null,
+            "mandatory": true,
+            "fact_status": "VERIFIED",
+            "source_ref": "SRC-T6-DWB-01"
+          },
+          {
+            "criterion": "General board registration age",
+            "requirement_en": "The district Labour Department page states age 18 to 60 for registration under the unorganised workers boards.",
+            "requirement_ta": null,
+            "mandatory": true,
+            "fact_status": "PARTIALLY_VERIFIED",
+            "source_ref": "SRC-T6-DWB-04"
+          },
+          {
+            "criterion": "Active registration for claims",
+            "requirement_en": "TNUWWB claims require the worker registration to be live when the claim event occurs.",
+            "requirement_ta": null,
+            "mandatory": true,
+            "fact_status": "VERIFIED",
+            "source_ref": "SRC-T6-DWB-05"
+          },
+          {
+            "criterion": "Work and identity documents",
+            "requirement_en": "The shared portal requests proof of employment, identity, ration card, bank account, Aadhaar and nominee details.",
+            "requirement_ta": null,
+            "mandatory": true,
+            "fact_status": "VERIFIED",
+            "source_ref": "SRC-T6-DWB-02"
+          }
+        ],
+        "unknown_criteria": [
+          "Whether DOME has a separate ESI/EPF exclusion",
+          "Which occupation-specific employment certificate a domestic worker should use if the household employer cannot issue it",
+          "Whether every generic benefit and rate in the shared schedule is currently claimable by DOME members"
+        ]
+      },
+      "exclusions": {
+        "summary_en": "Applicants outside Tamil Nadu or not engaged in domestic work cannot use the DOME category; claim-specific exclusions and any EPF/ESI bar require confirmation.",
+        "summary_ta": null,
+        "items": [
+          {
+            "exclusion_en": "Not engaged in domestic work",
+            "exclusion_ta": null,
+            "basis": "EXPLICIT",
+            "source_ref": "SRC-T6-DWB-01"
+          },
+          {
+            "exclusion_en": "A lapsed registration cannot support a claim for an event when the registration was not live",
+            "exclusion_ta": null,
+            "basis": "EXPLICIT",
+            "source_ref": "SRC-T6-DWB-05"
+          }
+        ]
+      },
+      "documents": [
+        {
+          "document_id": "employment-certificate-or-other-accepted",
+          "name_en": "Employment certificate or other accepted proof of domestic work",
+          "name_ta": null,
+          "requirement": "MANDATORY",
+          "applies_to": null,
+          "purpose": "Establish occupation for registration",
+          "alternative_accepted": null,
+          "copy_requirement": "DIGITAL_UPLOAD",
+          "issuing_authority": "Employer, registered trade union, designated Labour or Revenue officer; confirm the acceptable issuer for DOME",
+          "validity_requirement": null,
+          "source_ref": "SRC-T6-DWB-02"
+        },
+        {
+          "document_id": "identity-and-date-of-birth-proof",
+          "name_en": "Identity and date-of-birth proof",
+          "name_ta": null,
+          "requirement": "MANDATORY",
+          "applies_to": null,
+          "purpose": "Worker identity and general age test",
+          "alternative_accepted": null,
+          "copy_requirement": "DIGITAL_UPLOAD",
+          "issuing_authority": null,
+          "validity_requirement": null,
+          "source_ref": "SRC-T6-DWB-02"
+        },
+        {
+          "document_id": "tamil-nadu-family/ration-card",
+          "name_en": "Tamil Nadu family/ration card",
+          "name_ta": null,
+          "requirement": "MANDATORY",
+          "applies_to": null,
+          "purpose": "Address and family details",
+          "alternative_accepted": null,
+          "copy_requirement": "DIGITAL_UPLOAD",
+          "issuing_authority": null,
+          "validity_requirement": null,
+          "source_ref": "SRC-T6-DWB-02"
+        },
+        {
+          "document_id": "bank-passbook-first-page",
+          "name_en": "Bank passbook first page",
+          "name_ta": null,
+          "requirement": "MANDATORY",
+          "applies_to": null,
+          "purpose": "Benefit disbursement account",
+          "alternative_accepted": null,
+          "copy_requirement": "DIGITAL_UPLOAD",
+          "issuing_authority": null,
+          "validity_requirement": null,
+          "source_ref": "SRC-T6-DWB-02"
+        },
+        {
+          "document_id": "aadhaar-card",
+          "name_en": "Aadhaar card",
+          "name_ta": null,
+          "requirement": "SUPPORTING",
+          "applies_to": null,
+          "purpose": "Identity and portal verification",
+          "alternative_accepted": null,
+          "copy_requirement": "DIGITAL_UPLOAD",
+          "issuing_authority": null,
+          "validity_requirement": null,
+          "source_ref": "SRC-T6-DWB-02"
+        },
+        {
+          "document_id": "nominee-/-family-member-proof",
+          "name_en": "Nominee / family-member proof",
+          "name_ta": null,
+          "requirement": "CONDITIONAL",
+          "applies_to": null,
+          "purpose": "Nomination and family claims",
+          "alternative_accepted": null,
+          "copy_requirement": "DIGITAL_UPLOAD",
+          "issuing_authority": null,
+          "validity_requirement": null,
+          "source_ref": "SRC-T6-DWB-02"
+        }
+      ],
+      "application_process": {
+        "channel_type": "ONLINE_OFFICIAL_PORTAL",
+        "official_urls": [
+          "https://tnuwwb.tn.gov.in/applications/natureofwork",
+          "https://tnuwwb.tn.gov.in/applications/register/1",
+          "https://tnuwwb.tn.gov.in/claims/login"
+        ],
+        "steps_en": [
+          "Select the TN Domestic WWB / DOME — Domestic Work occupation category.",
+          "Submit the shared worker-registration form and the requested work, identity, family, bank and nominee documents.",
+          "Wait for approval by the Assistant Commissioner of Labour and retain the permanent registration number/card.",
+          "Renew before expiry; the district page states five-year renewal until age 60.",
+          "Submit a claim online only while registration is live. Registration, renewal and claims are free.",
+          "Confirm DOME-specific benefit amounts and claim form with the district Assistant Commissioner of Labour before incurring expenses."
+        ],
+        "steps_ta": [],
+        "approval_authority": "Assistant Commissioner of Labour (Social Security Scheme), Government of Tamil Nadu",
+        "disbursement": "Welfare assistance is transferred to the registered worker's bank account through the board's payment system; exact current DOME-specific process should be confirmed.",
+        "tracking": "TNUWWB portal registration number and online claim status.",
+        "grievance": "TNUWWB portal and district Assistant Commissioner of Labour (Social Security Scheme).",
+        "url_verification": "VERIFIED_LIVE"
+      },
+      "deadlines": {
+        "open_throughout_year": true,
+        "current_window": "No annual DOME window is shown; the online registration and claims portal is currently accessible. Claim deadlines vary by event; check the relevant current form.",
+        "window_source_ref": "SRC-T6-DWB-02",
+        "renewal_required": true,
+        "renewal_detail": "District Labour page says renew once every five years until age 60; claims require live registration.",
+        "deadline_confidence": "CONFIRMED_CURRENT"
+      },
+      "department": {
+        "ministry": null,
+        "department": "Labour Welfare and Skill Development Department, Government of Tamil Nadu",
+        "implementing_agency": "Tamil Nadu Unorganised Workers Welfare Board (TNUWWB)",
+        "directorate_or_board": "Tamil Nadu Domestic Workers Welfare Board",
+        "district_office": "Assistant Commissioner of Labour (Social Security Scheme), district office",
+        "helpline": null,
+        "email": null,
+        "website": "https://tnuwwb.tn.gov.in/",
+        "grievance_portal": "https://tnuwwb.tn.gov.in/",
+        "contact_verification": "VERIFIED_OFFICIAL"
+      },
+      "sources": [
+        {
+          "source_id": "SRC-T6-DWB-01",
+          "title": "Board & Nature of Work — Tamil Nadu Unorganised Workers Welfare Board",
+          "issuing_authority": "Tamil Nadu Unorganised Workers Welfare Board",
+          "url": "https://tnuwwb.tn.gov.in/applications/natureofwork",
+          "source_type": "OFFICIAL_SCHEME_PORTAL",
+          "publication_date": null,
+          "last_updated_date": null,
+          "accessed_date": "2026-12-18",
+          "is_official": true,
+          "evidence_strength": "STRONG",
+          "claims_supported": [
+            "Official roster names Tamil Nadu Domestic Workers Welfare Board",
+            "Domestic work is separately coded DOME",
+            "Domestic work is an occupation category on the TNUWWB registration portal"
+          ],
+          "relevant_section": null,
+          "limitations": null
+        },
+        {
+          "source_id": "SRC-T6-DWB-02",
+          "title": "New registration and required documents — TNUWWB",
+          "issuing_authority": "Tamil Nadu Unorganised Workers Welfare Board",
+          "url": "https://tnuwwb.tn.gov.in/applications/register/1",
+          "source_type": "OFFICIAL_APPLICATION_PORTAL",
+          "publication_date": null,
+          "last_updated_date": null,
+          "accessed_date": "2026-12-18",
+          "is_official": true,
+          "evidence_strength": "STRONG",
+          "claims_supported": [
+            "Registration, renewal, claims and submissions are free",
+            "Application is approved by the Assistant Commissioner of Labour before permanent registration number is issued",
+            "Employment certificate, identity proof, ration card, bank account, Aadhaar and nominee information are requested"
+          ],
+          "relevant_section": null,
+          "limitations": "Generic portal instructions; no DOME-specific checklist was found."
+        },
+        {
+          "source_id": "SRC-T6-DWB-03",
+          "title": "Labour Welfare and Skill Development Department Policy Note 2025-26 — Unorganised Workers Welfare Boards",
+          "issuing_authority": "Government of Tamil Nadu, Labour Welfare and Skill Development Department",
+          "url": "https://labour.tn.gov.in/pdf/policy_note_lwsd_e_pn_2025_26.pdf",
+          "source_type": "POLICY_NOTE",
+          "publication_date": null,
+          "last_updated_date": null,
+          "accessed_date": "2026-12-18",
+          "is_official": true,
+          "evidence_strength": "STRONG",
+          "claims_supported": [
+            "Lists 20 Unorganised Workers Welfare Boards; Domestic Workers Welfare Board is roster item 14",
+            "Groups the Manual Workers Board and 17 other boards for 2024-25 benefits and reporting",
+            "Grouped schedule includes common assistance amounts for death, funeral, marriage, maternity, education, spectacles and pension",
+            "2024-25 registrations and disbursements for the Manual Board and 17 other boards are not disaggregated by board"
+          ],
+          "relevant_section": null,
+          "limitations": "The common schedule is not separately itemized for Domestic Workers; the note is a 2025-26 policy note reporting 2024-25 results."
+        },
+        {
+          "source_id": "SRC-T6-DWB-04",
+          "title": "Social Security Scheme — Assistant Commissioner of Labour (SSS), Thanjavur District",
+          "issuing_authority": "Thanjavur District Administration, Government of Tamil Nadu",
+          "url": "https://thanjavur.nic.in/social-security-scheme/",
+          "source_type": "OFFICIAL_DEPARTMENT_WEBPAGE",
+          "publication_date": null,
+          "last_updated_date": null,
+          "accessed_date": "2026-12-18",
+          "is_official": true,
+          "evidence_strength": "MODERATE",
+          "claims_supported": [
+            "Lists Domestic Workers Welfare Board among the manual-worker boards",
+            "General registration age 18-60, five-year renewal and free services",
+            "Lists an older common benefit schedule for the group"
+          ],
+          "relevant_section": null,
+          "limitations": "District page groups multiple boards and its benefit table is older than the 2025-26 Labour Policy Note; use for common enrollment mechanics, not as the final current rate source."
+        },
+        {
+          "source_id": "SRC-T6-DWB-05",
+          "title": "Welfare Claim and forms — TNUWWB",
+          "issuing_authority": "Tamil Nadu Unorganised Workers Welfare Board",
+          "url": "https://tnuwwb.tn.gov.in/docs/welfare-claim.pdf",
+          "source_type": "GOVERNMENT_FORM",
+          "publication_date": null,
+          "last_updated_date": null,
+          "accessed_date": "2026-12-18",
+          "is_official": true,
+          "evidence_strength": "MODERATE",
+          "claims_supported": [
+            "Claims require live registration",
+            "Forms group other manual-worker boards",
+            "The portal schedule lists pension ₹1,000/month and spectacles up to ₹500 for the common board group"
+          ],
+          "relevant_section": null,
+          "limitations": "Static grouped claim table conflicts with the higher ₹1,200 pension and ₹750 spectacles figures in the 2025-26 Policy Note; no DOME-specific table."
+        }
+      ],
+      "verification": {
+        "status": "PARTIALLY_VERIFIED",
+        "qa_result": "ACCEPTED_WITH_LIMITATIONS",
+        "urimai_review_date": "2026-12-18",
+        "next_review_due": "2027-03-31",
+        "confidence_notes": [
+          "The official portal separately lists TN Domestic WWB and DOME — Domestic Work, supporting a distinct board-level identity.",
+          "The 2025-26 Labour Policy Note is the newest retrieved official rate source; its common-group table is not a DOME-specific schedule.",
+          "The online portal remains the live application channel and states that registration, renewal and claims are free."
+        ],
+        "evidence_gaps": [
+          "No DOME-specific Government Order or benefit-rate table was found",
+          "The Policy Note groups Domestic Workers with 17 boards and does not provide board-level registrations/disbursements",
+          "Current portal and current Policy Note conflict on pension (₹1,000 vs ₹1,200/month) and spectacles (₹500 vs ₹750)",
+          "Any EPF/ESI exclusion or household-employer-specific proof rule for DOME was not confirmed separately"
+        ],
+        "conflicts": [
+          {
+            "field": "monthly pension and spectacles",
+            "values_in_conflict": [
+              "2025-26 Labour Policy Note common schedule: ₹1,200/month pension; spectacles up to ₹750",
+              "TNUWWB static common claim table: ₹1,000/month pension; spectacles up to ₹500"
+            ],
+            "authorities": [
+              "Government of Tamil Nadu Labour Policy Note 2025-26",
+              "TNUWWB welfare claim table"
+            ],
+            "resolution": "PRESENTED_BOTH",
+            "note": "Use the more recent Policy Note as the latest reported schedule, but present the portal conflict and require DOME-level confirmation before a citizen relies on it."
+          }
+        ],
+        "superseded_rules": []
+      },
+      "translations": {
+        "title_ta": "தமிழ்நாடு வீட்டுப் பணியாளர்கள் நல வாரியம்",
+        "short_description_ta": null,
+        "benefits_ta": [],
+        "eligibility_ta": [],
+        "exclusions_ta": [],
+        "documents_ta": [],
+        "application_steps_ta": [],
+        "warnings_ta": [],
+        "next_step_ta": null,
+        "review_flags": [
+          "Tamil content requires review"
+        ]
+      },
+      "citizen_answers": {
+        "what_is_it": {
+          "en": "A separate welfare-board registration category for domestic workers in Tamil Nadu, code DOME.",
+          "ta": "தமிழ்நாட்டில் வீட்டுப் பணியாளர்களுக்கான தனி நலவாரியப் பதிவு வகை; குறியீடு DOME.",
+          "ta_name_source": "OFFICIAL_PUBLISHED",
+          "translation_review_required": true
+        },
+        "who_is_it_for": {
+          "en": "Domestic workers in Tamil Nadu who meet the shared TNUWWB registration rules.",
+          "ta": "TNUWWB பொதுப் பதிவு விதிகளைப் பூர்த்தி செய்யும் தமிழ்நாட்டு வீட்டுப் பணியாளர்கள்.",
+          "ta_name_source": "OFFICIAL_PUBLISHED",
+          "translation_review_required": true
+        },
+        "what_you_get": {
+          "en": "Free registration and access to the common board claim system; the DOME-specific benefit schedule is not separately published.",
+          "ta": "கட்டணமில்லா பதிவு மற்றும் பொதுவான நலவாரியக் கோரிக்கை வாயில்; DOME-க்கான தனி உதவித் தொகை அட்டவணை வெளியிடப்படவில்லை.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "conditions": {
+          "en": "Keep registration active, renew before expiry, and confirm current DOME claim rules and amounts with the district Labour office.",
+          "ta": "பதிவைச் செயலில் வைத்துப் புதுப்பிக்கவும்; DOME கோரிக்கை விதி மற்றும் தொகையை மாவட்ட தொழிலாளர் அலுவலகத்தில் உறுதிப்படுத்தவும்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "who_cannot_apply": {
+          "en": "A person not engaged in domestic work cannot register under DOME. Other exclusions require confirmation.",
+          "ta": "வீட்டுப் பணியில் ஈடுபடாதவர் DOME-இல் பதிவு செய்ய முடியாது; மற்ற விலக்குகள் உறுதிப்படுத்தப்பட வேண்டும்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "documents_needed": {
+          "en": "Work certificate/proof, identity and age proof, ration card, bank passbook, Aadhaar and nominee details as requested by the portal.",
+          "ta": "பணிச்சான்று, அடையாளம்/வயது சான்று, குடும்ப அட்டை, வங்கிப் புத்தகம், ஆதார் மற்றும் நியமனதாரர் விவரம்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "where_to_apply": {
+          "en": "TNUWWB portal; district Assistant Commissioner of Labour (Social Security Scheme) for help.",
+          "ta": "TNUWWB இணையதளம்; உதவிக்கு மாவட்ட தொழிலாளர் உதவி ஆணையர் (SSS).",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "deadline": {
+          "en": "No annual DOME window is shown; claims have event-specific timelines.",
+          "ta": "தனி ஆண்டு விண்ணப்பச் சாளரம் காட்டப்படவில்லை; கோரிக்கைக்கு நிகழ்வு சார்ந்த காலவரம்பு உண்டு.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "verify_before_applying": {
+          "en": "Do not pay a fee. Confirm the DOME-specific schedule because official group tables conflict on pension and spectacles amounts.",
+          "ta": "கட்டணம் செலுத்த வேண்டாம். ஓய்வூதியம், கண்கண்ணாடித் தொகையில் அதிகாரப்பூர்வ அட்டவணைகள் முரண்படுவதால் DOME தொகையை உறுதிப்படுத்தவும்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        }
+      },
+      "eligibility_rules": [
+        {
+          "condition_id": "dome-domestic-work",
+          "attribute": "occupation_code",
+          "operator": "eq",
+          "required_value": "DOME",
+          "logic": "ALL_OF",
+          "applies_to": "ALL_APPLICANTS",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "Domestic work is a separate category on the TNUWWB portal.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-DWB-01",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "HIGH",
+          "verification": "VERIFIED"
+        },
+        {
+          "condition_id": "dome-age",
+          "attribute": "age_years",
+          "operator": "between",
+          "required_value": [
+            18,
+            60
+          ],
+          "logic": "ALL_OF",
+          "applies_to": "ALL_APPLICANTS",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "The district Labour page gives the general 18-60 registration range for the unorganised workers boards; confirm any DOME-specific exception.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-DWB-04",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "MEDIUM",
+          "verification": "PARTIALLY_VERIFIED"
+        },
+        {
+          "condition_id": "dome-registration-live",
+          "attribute": "registration_live_at_claim",
+          "operator": "eq",
+          "required_value": true,
+          "logic": "ALL_OF",
+          "applies_to": "ALL_APPLICANTS",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "TNUWWB claim guidance requires live registration when the claim event occurs.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-DWB-05",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "HIGH",
+          "verification": "VERIFIED"
+        }
+      ],
+      "editorial_notes": {
+        "granularity_decision": "One record for the separately named Domestic Workers Welfare Board / DOME occupation code. Keep the TNUWWB Labour Card and portal as an access gateway, not as a substitute for the board identity. Shared benefit amounts are recorded only as a grouped schedule and not asserted as a DOME-specific order.",
+        "deduplication_note": "Parent/gateway: tn-unorganised-workers-welfare-board. No current master record identifies the Domestic Workers Welfare Board separately. This record does not duplicate the gateway; it identifies a separate board and code.",
+        "open_questions": [
+          "Obtain the current DOME-specific Government Order or benefit schedule",
+          "Confirm DOME employment-proof alternatives",
+          "Resolve the ₹1,000/₹1,200 pension and ₹500/₹750 spectacles conflict at board level",
+          "Confirm any EPF/ESI exclusion and DOME-specific eligibility rules"
+        ],
+        "reviewer_notes": [
+          "The Labour Policy Note 2025-26 lists 20 boards, while the portal policy/header says 18 and the nature-of-work list folds Salt Pan and GIG work into Manual Workers. Use the dated Policy Note roster for canonical board identity and retain this count conflict in the research log."
+        ]
+      }
+    },
+    {
+      "id": "echs-ex-servicemen-healthcare",
+      "identity": {
+        "name_en": "Ex-Servicemen Contributory Health Scheme (ECHS)",
+        "name_ta": "முன்னாள் படைவீரர் பங்களிப்பு சுகாதாரத் திட்டம்",
+        "name_ta_source": "RESEARCH_TRANSLATION",
+        "tamil_display_name_note": null,
+        "original_official_name": "Ex-Servicemen Contributory Health Scheme (ECHS)",
+        "alternative_names": [
+          "Ex-Servicemen Contributory Health Scheme",
+          "Veterans health scheme"
+        ],
+        "acronym": "ECHS",
+        "former_names": [],
+        "description_en": "A Central Government contributory medical-care scheme for eligible ex-servicemen pensioners and their dependents.",
+        "overview_en": "ECHS provides outpatient and inpatient care through its polyclinics, service hospitals and empanelled civil hospitals for eligible ex-servicemen pensioners and their dependents. Membership generally requires ex-servicemen status and a qualifying defence pension from CDA; dependents face separate relationship, age and income rules and are subject to annual validation. A one-time contribution is normally paid by rank (the official brochure lists ₹30,000, ₹67,000 and ₹1,20,000 tiers), with specified exemptions. Treatment is described as cashless and without a monetary ceiling within ECHS rules. This is a central scheme and is not the same entitlement as assistance administered by the Tamil Nadu Directorate of Ex-servicemen Welfare.",
+        "overview_ta": "தகுதி வாய்ந்த முன்னாள் படைவீரர் ஓய்வூதியதாரர்கள் மற்றும் அவர்களின் சார்ந்தவர்களுக்கு ECHS மருத்துவமனைகள் மற்றும் அங்கீகரிக்கப்பட்ட மருத்துவமனைகள் வழியாக வெளிநோயாளர்/உள்நோயாளர் சிகிச்சை வழங்கும் மத்திய அரசு திட்டம். முன்னாள் படைவீரர் நிலை மற்றும் CDA வழங்கும் தகுதி வாய்ந்த பாதுகாப்புப் படை ஓய்வூதியம் பொதுவாக தேவை. சார்ந்தவர்களுக்கு தனி வயது/வருமான விதிகளும் ஆண்டு சரிபார்ப்பும் உண்டு. தரவரிசையைப் பொறுத்து ஒருமுறை பங்களிப்பு பொதுவாக செலுத்தப்படும்; குறிப்பிட்ட பிரிவுகளுக்கு விலக்கு உண்டு. இது தமிழ்நாடு முன்னாள் படைவீரர் நலத் துறையின் உதவிகளிலிருந்து தனியான மத்திய திட்டம்."
+      },
+      "jurisdiction": {
+        "level": "CENTRAL",
+        "geographic_applicability": "All India",
+        "urban_rural": "BOTH",
+        "tamil_nadu_access_note": "Tamil Nadu applicants use the same scheme rules as applicants elsewhere in India."
+      },
+      "classification": {
+        "category": "Healthcare",
+        "subcategory": "Contributory medical coverage for eligible ex-servicemen and dependents",
+        "scheme_type": [
+          "HEALTHCARE_SERVICE",
+          "SOCIAL_INSURANCE"
+        ],
+        "target_beneficiary_groups": [
+          "Ex-servicemen pensioners",
+          "Eligible family pensioners",
+          "Eligible dependents of an ECHS primary beneficiary"
+        ],
+        "operational_status": "OPERATIONAL",
+        "continuing_or_time_limited": "CONTINUING",
+        "parent_scheme": null,
+        "components": [],
+        "launch_date": "2003-04-01",
+        "rules_year": "ECHS scheme; contribution/dependent rules checked against 2023 brochure and 2026 circular index"
+      },
+      "description": {
+        "en": "A Central Government contributory medical-care scheme for eligible ex-servicemen pensioners and their dependents.",
+        "ta": "தகுதி வாய்ந்த முன்னாள் படைவீரர் ஓய்வூதியதாரர்கள் மற்றும் அவர்களின் சார்ந்தவர்களுக்கு ECHS மருத்துவமனைகள் மற்றும் அங்கீகரிக்கப்பட்ட மருத்துவமனைகள் வழியாக வெளிநோயாளர்/உள்நோயாளர் சிகிச்சை வழங்கும் மத்திய அரசு திட்டம். முன்னாள் படைவீரர் நிலை மற்றும் CDA வழங்கும் தகுதி வாய்ந்த பாதுகாப்புப் படை ஓய்வூதியம் பொதுவாக தேவை. சார்ந்தவர்களுக்கு தனி வயது/வருமான விதிகளும் ஆண்டு சரிபார்ப்பும் உண்டு. தரவரிசையைப் பொறுத்து ஒருமுறை பங்களிப்பு பொதுவாக செலுத்தப்படும்; குறிப்பிட்ட பிரிவுகளுக்கு விலக்கு உண்டு. இது தமிழ்நாடு முன்னாள் படைவீரர் நலத் துறையின் உதவிகளிலிருந்து தனியான மத்திய திட்டம்.",
+        "ta_name_source": "RESEARCH_TRANSLATION",
+        "translation_review_required": true
+      },
+      "benefits": {
+        "summary_en": "Cashless outpatient and inpatient medical care at ECHS polyclinics, service hospitals and empanelled hospitals, subject to scheme rules and referral procedures. The scheme generally requires a one-time rank-based contribution; exemptions apply to specified categories.",
+        "summary_ta": "ECHS விதிகளின்படி ECHS பாலிகிளினிக், சேவை மருத்துவமனை மற்றும் அங்கீகரிக்கப்பட்ட மருத்துவமனைகளில் பணமில்லா வெளிநோயாளர்/உள்நோயாளர் சிகிச்சை. பொதுவாக தரவரிசை அடிப்படையிலான ஒருமுறை பங்களிப்பு உண்டு; குறிப்பிட்ட பிரிவுகளுக்கு விலக்கு உண்டு.",
+        "amounts": [
+          {
+            "value": 30000,
+            "currency": "INR",
+            "amount_display": "One-time contribution: Recruit to Havildar and equivalent ranks",
+            "period": "ONE_TIME",
+            "as_of": null,
+            "fact_status": "PARTIALLY_VERIFIED"
+          },
+          {
+            "value": 67000,
+            "currency": "INR",
+            "amount_display": "One-time contribution: Naib Subedar/Subedar/Subedar Major and equivalents",
+            "period": "ONE_TIME",
+            "as_of": null,
+            "fact_status": "PARTIALLY_VERIFIED"
+          },
+          {
+            "value": 120000,
+            "currency": "INR",
+            "amount_display": "One-time contribution: Officers",
+            "period": "ONE_TIME",
+            "as_of": null,
+            "fact_status": "PARTIALLY_VERIFIED"
+          }
+        ],
+        "benefit_components": [
+          {
+            "component": "Outpatient and inpatient care",
+            "amount_value": null,
+            "amount_display": "Cashless treatment and medicines through ECHS polyclinics, service hospitals and empanelled hospitals, subject to referrals and service availability.",
+            "frequency": "AS_INVOICED",
+            "conditions": "Eligible primary beneficiary or eligible dependent.",
+            "fact_status": "VERIFIED"
+          },
+          {
+            "component": "One-time membership contribution",
+            "amount_value": null,
+            "amount_display": "Official 2023 brochure lists ₹30,000 / ₹67,000 / ₹1,20,000 by rank; specified categories are exempt.",
+            "frequency": "ONE_TIME",
+            "conditions": "Contribution category depends on rank and retirement status.",
+            "fact_status": "PARTIALLY_VERIFIED"
+          }
+        ],
+        "proposed_changes": [],
+        "not_provided": [],
+        "important_limitations": [
+          "Not open to all veterans: the general rule requires ESM status and a qualifying defence pension; only categories covered by Ministry orders qualify.",
+          "Dependents have separate age and income criteria and may need annual validation; a 2026 policy listing supersedes reliance on older dependent rules.",
+          "Treatment is subject to ECHS referral rules, empanelment and facility availability; this is not an unrestricted cash transfer.",
+          "Do not merge with the Tamil Nadu Directorate of Ex-servicemen Welfare record; that state record mentions ECHS but does not create ECHS eligibility."
+        ],
+        "combinable_with_other_schemes": null
+      },
+      "eligibility": {
+        "summary_en": "An ex-serviceman with ESM status who draws a qualifying service, disability or family pension from the Controller of Defence Accounts, or another category expressly extended by Ministry of Defence orders. Dependents must satisfy separate relationship, age and income rules.",
+        "summary_ta": "CDA வழியாகத் தகுதி வாய்ந்த சேவை/ஊனமுற்றோர்/குடும்ப ஓய்வூதியம் பெறும் முன்னாள் படைவீரர்; அல்லது பாதுகாப்பு அமைச்சக உத்தரவால் சேர்க்கப்பட்ட பிற வகை. சார்ந்தவர்களுக்கு தனி உறவு, வயது, வருமான விதிகள் உண்டு.",
+        "criteria": [
+          {
+            "criterion": "Ex-servicemen status",
+            "requirement_en": "Primary applicant must have ESM status, subject to the categories expressly extended by Ministry of Defence orders.",
+            "requirement_ta": null,
+            "mandatory": true,
+            "fact_status": "VERIFIED",
+            "source_ref": "SRC-T6-ECHS-02"
+          },
+          {
+            "criterion": "Qualifying pension",
+            "requirement_en": "The general rule requires a service, disability or family pension drawn from CDA; some specially notified categories may differ.",
+            "requirement_ta": null,
+            "mandatory": true,
+            "fact_status": "PARTIALLY_VERIFIED",
+            "source_ref": "SRC-T6-ECHS-02"
+          },
+          {
+            "criterion": "Dependent eligibility",
+            "requirement_en": "Dependents must meet relationship, age and income requirements and current annual validation rules.",
+            "requirement_ta": null,
+            "mandatory": true,
+            "fact_status": "PARTIALLY_VERIFIED",
+            "source_ref": "SRC-T6-ECHS-03"
+          }
+        ],
+        "unknown_criteria": [
+          "Current detailed dependent income ceiling after the September 2026 annual-validation policy",
+          "Any contribution exemptions or rate amendments after the 2023 brochure"
+        ]
+      },
+      "exclusions": {
+        "summary_en": "General residents, civilians without an ECHS-authorized category, and dependents who fail the current relationship, age, income or annual-validation requirements are not eligible.",
+        "summary_ta": null,
+        "items": [
+          {
+            "exclusion_en": "A person without ESM status and without an expressly extended category",
+            "exclusion_ta": null,
+            "basis": "EXPLICIT",
+            "source_ref": "SRC-T6-ECHS-02"
+          },
+          {
+            "exclusion_en": "Dependents who do not satisfy the applicable current dependency criteria",
+            "exclusion_ta": null,
+            "basis": "EXPLICIT",
+            "source_ref": "SRC-T6-ECHS-03"
+          }
+        ]
+      },
+      "documents": [
+        {
+          "document_id": "service/discharge-record-and-ppo",
+          "name_en": "Service/discharge record and PPO",
+          "name_ta": null,
+          "requirement": "MANDATORY",
+          "applies_to": null,
+          "purpose": "Establish ESM status and pension category",
+          "alternative_accepted": null,
+          "copy_requirement": "DIGITAL_UPLOAD",
+          "issuing_authority": null,
+          "validity_requirement": null,
+          "source_ref": "SRC-T6-ECHS-02"
+        },
+        {
+          "document_id": "echs-online-application-and-dependent-pr",
+          "name_en": "ECHS online application and dependent proofs",
+          "name_ta": null,
+          "requirement": "MANDATORY",
+          "applies_to": null,
+          "purpose": "Registration and family membership",
+          "alternative_accepted": null,
+          "copy_requirement": "DIGITAL_UPLOAD",
+          "issuing_authority": null,
+          "validity_requirement": null,
+          "source_ref": "SRC-T6-ECHS-02"
+        },
+        {
+          "document_id": "contribution-receipt-or-exemption-proof",
+          "name_en": "Contribution receipt or exemption proof",
+          "name_ta": null,
+          "requirement": "CONDITIONAL",
+          "applies_to": null,
+          "purpose": "Membership contribution or exemption",
+          "alternative_accepted": null,
+          "copy_requirement": "DIGITAL_UPLOAD",
+          "issuing_authority": null,
+          "validity_requirement": null,
+          "source_ref": "SRC-T6-ECHS-02"
+        }
+      ],
+      "application_process": {
+        "channel_type": "MIXED",
+        "official_urls": [
+          "https://www.echs.gov.in/"
+        ],
+        "steps_en": [
+          "Check that the primary beneficiary fits the current ESM/pension category or a notified extension.",
+          "Apply through the ECHS membership system and list eligible dependents with supporting documents.",
+          "Pay the rank-based one-time contribution, unless an official exemption applies.",
+          "Complete annual dependent validation where required and keep the 64 KB ECHS card or approved temporary slip available.",
+          "Use the parent ECHS polyclinic for referral except in emergencies."
+        ],
+        "steps_ta": [],
+        "approval_authority": "ECHS Station Headquarters / Regional Centre under Central Organisation ECHS, Ministry of Defence",
+        "disbursement": "Medical services are provided cashlessly through ECHS facilities; no general cash grant is paid to the member.",
+        "tracking": "ECHS smart card and parent polyclinic/Regional Centre.",
+        "grievance": "ECHS Central Organisation and parent polyclinic/Regional Centre.",
+        "url_verification": "VERIFIED_LIVE"
+      },
+      "deadlines": {
+        "open_throughout_year": true,
+        "current_window": "No annual new-member window stated; dependent annual validation may apply under the 2026 policy.",
+        "window_source_ref": "SRC-T6-ECHS-03",
+        "renewal_required": true,
+        "renewal_detail": "Membership is not a seasonal application; dependent annual validation is required for specified dependents under current policy.",
+        "deadline_confidence": "INDICATIVE"
+      },
+      "department": {
+        "ministry": "Ministry of Defence",
+        "department": "Department of Ex-Servicemen Welfare",
+        "implementing_agency": "Central Organisation ECHS and Regional Centres ECHS",
+        "directorate_or_board": "Ex-Servicemen Contributory Health Scheme",
+        "district_office": null,
+        "helpline": null,
+        "email": null,
+        "website": "https://www.echs.gov.in/",
+        "grievance_portal": "https://www.echs.gov.in/",
+        "contact_verification": "VERIFIED_OFFICIAL"
+      },
+      "sources": [
+        {
+          "source_id": "SRC-T6-ECHS-01",
+          "title": "Ex-Servicemen Contributory Health Scheme — official overview",
+          "issuing_authority": "Central Organisation ECHS, Ministry of Defence",
+          "url": "https://www.echs.gov.in/about",
+          "source_type": "OFFICIAL_DEPARTMENT_WEBPAGE",
+          "publication_date": null,
+          "last_updated_date": null,
+          "accessed_date": "2026-12-18",
+          "is_official": true,
+          "evidence_strength": "STRONG",
+          "claims_supported": [
+            "ECHS is a Central Government medical scheme for ex-servicemen and eligible dependents",
+            "Cashless care at ECHS polyclinics, service hospitals and empanelled hospitals",
+            "One-time contribution varies by rank from ₹30,000 to ₹1,20,000",
+            "No monetary ceiling on treatment is stated on the current overview"
+          ],
+          "relevant_section": null,
+          "limitations": null
+        },
+        {
+          "source_id": "SRC-T6-ECHS-02",
+          "title": "ECHS Information Brochure and Eligibility Conditions (2023)",
+          "issuing_authority": "Central Organisation ECHS, Ministry of Defence",
+          "url": "https://www.echs.gov.in/assets/policy/FINAL%20ECHS%20BROCHURE%202023.pdf",
+          "source_type": "OTHER_OFFICIAL_PUBLICATION",
+          "publication_date": null,
+          "last_updated_date": null,
+          "accessed_date": "2026-12-18",
+          "is_official": true,
+          "evidence_strength": "STRONG",
+          "claims_supported": [
+            "Core eligibility: ex-servicemen status and a qualifying service/disability/family pension from CDA",
+            "Dependent spouse, children and parents may qualify under relationship, age and income conditions",
+            "One-time contribution by rank: ₹30,000, ₹67,000 or ₹1,20,000",
+            "Specific contribution exemptions for pre-1996 retirees, war widows and battle casualties"
+          ],
+          "relevant_section": null,
+          "limitations": "Full contribution and dependent rules are from the 2023 brochure; confirm any superseding 2026 order before enrollment."
+        },
+        {
+          "source_id": "SRC-T6-ECHS-03",
+          "title": "Official Circulars, Policies & Orders — ECHS (2026)",
+          "issuing_authority": "Central Organisation ECHS, Ministry of Defence",
+          "url": "https://www.echs.gov.in/circulars.php",
+          "source_type": "OFFICIAL_DEPARTMENT_WEBPAGE",
+          "publication_date": null,
+          "last_updated_date": null,
+          "accessed_date": "2026-12-18",
+          "is_official": true,
+          "evidence_strength": "STRONG",
+          "claims_supported": [
+            "ECHS issued a 15 September 2026 policy on annual validation of dependents and income ceiling criteria",
+            "2026 updates also cover card use and claims"
+          ],
+          "relevant_section": null,
+          "limitations": "The page index was retrieved; the linked annual-validation PDF should be read before publishing exact 2026 dependent limits."
+        }
+      ],
+      "verification": {
+        "status": "PARTIALLY_VERIFIED",
+        "qa_result": "ACCEPTED_WITH_LIMITATIONS",
+        "urimai_review_date": "2026-12-18",
+        "next_review_due": "2027-03-31",
+        "confidence_notes": [
+          "ECHS is an independent Central Government medical scheme, not a Tamil Nadu-only grant.",
+          "The current ECHS portal describes the scheme as cashless/capless; the detailed eligibility and contribution table used here is from the official ECHS brochure.",
+          "Annual validation of dependents and income criteria was updated by a 2026 policy listing; the PDF itself still requires extraction."
+        ],
+        "evidence_gaps": [
+          "Read and extract the 15 September 2026 annual-validation policy to confirm the current income ceiling and dependent-document requirements",
+          "Confirm whether contribution rates changed after the official 2023 brochure",
+          "Current portal workflow, replacement-card fees and referral procedures should be confirmed before publication",
+          "TNEWW's state ex-servicemen record currently mentions ECHS; cross-link and remove duplicate generic benefit text during a coordinated master update"
+        ],
+        "conflicts": [],
+        "superseded_rules": [
+          "Do not import the age and dependency criteria from the 2023 FAQ without reviewing the ECHS annual-validation policy dated 15 September 2026."
+        ]
+      },
+      "translations": {
+        "title_ta": "முன்னாள் படைவீரர் பங்களிப்பு சுகாதாரத் திட்டம்",
+        "short_description_ta": null,
+        "benefits_ta": [],
+        "eligibility_ta": [],
+        "exclusions_ta": [],
+        "documents_ta": [],
+        "application_steps_ta": [],
+        "warnings_ta": [],
+        "next_step_ta": null,
+        "review_flags": [
+          "Tamil content requires review"
+        ]
+      },
+      "citizen_answers": {
+        "what_is_it": {
+          "en": "A Central Government medical scheme for eligible ex-servicemen pensioners and dependents.",
+          "ta": "தகுதி வாய்ந்த முன்னாள் படைவீரர் ஓய்வூதியதாரர்கள் மற்றும் சார்ந்தவர்களுக்கான மத்திய அரசு மருத்துவத் திட்டம்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "who_is_it_for": {
+          "en": "An ESM pensioner in a qualifying category and dependents who meet current ECHS rules.",
+          "ta": "ECHS விதிகளைப் பூர்த்தி செய்யும் முன்னாள் படைவீரர் ஓய்வூதியதாரர் மற்றும் சார்ந்தவர்கள்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "what_you_get": {
+          "en": "Cashless outpatient/inpatient care through ECHS facilities, subject to eligibility and referral rules.",
+          "ta": "தகுதி மற்றும் பரிந்துரை விதிகளுக்கு உட்பட்டு ECHS வழியாக பணமில்லா மருத்துவச் சிகிச்சை.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "conditions": {
+          "en": "A qualifying defence pension, one-time contribution or exemption, and current dependent validation may be required.",
+          "ta": "தகுதி வாய்ந்த பாதுகாப்புப் படை ஓய்வூதியம், ஒருமுறை பங்களிப்பு அல்லது விலக்கு, சார்ந்தவர்களுக்கு ஆண்டு சரிபார்ப்பு தேவைப்படலாம்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "who_cannot_apply": {
+          "en": "A civilian without an ECHS-authorized status or a dependent outside current criteria.",
+          "ta": "ECHS தகுதி இல்லாத பொதுமக்கள் அல்லது தற்போதைய சார்ந்தவர் விதிகளைப் பூர்த்தி செய்யாதவர்கள்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "documents_needed": {
+          "en": "Service/discharge records, PPO, online application, dependent proofs and contribution/exemption documents as applicable.",
+          "ta": "பணி/விடுவிப்பு பதிவுகள், PPO, இணைய விண்ணப்பம், சார்ந்தவர் ஆவணங்கள், பொருந்துமிடத்தில் பங்களிப்பு/விலக்கு ஆவணம்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "where_to_apply": {
+          "en": "The official ECHS portal and the applicant's parent polyclinic/Regional Centre.",
+          "ta": "அதிகாரப்பூர்வ ECHS இணையதளம் மற்றும் விண்ணப்பதாரரின் பாலிகிளினிக்/மண்டல மையம்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "deadline": {
+          "en": "No annual new-member window is listed; validate dependents when due.",
+          "ta": "ஆண்டு புதிய உறுப்பினர் சாளரம் குறிப்பிடப்படவில்லை; காலவரம்பில் சார்ந்தவர்களைச் சரிபார்க்கவும்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "verify_before_applying": {
+          "en": "Check 2026 dependent validation and contribution rules with ECHS before paying or relying on coverage.",
+          "ta": "பங்களிப்பு செலுத்தும் முன் அல்லது சிகிச்சை பெறும் முன் 2026 சார்ந்தவர்/பங்களிப்பு விதிகளை ECHS-இல் உறுதிப்படுத்தவும்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        }
+      },
+      "eligibility_rules": [
+        {
+          "condition_id": "echs-esm-status",
+          "attribute": "esm_status",
+          "operator": "eq",
+          "required_value": true,
+          "logic": "ALL_OF",
+          "applies_to": "ALL_APPLICANTS",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "Primary applicant must have ESM status or a specifically extended category.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-ECHS-02",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "HIGH",
+          "verification": "VERIFIED"
+        },
+        {
+          "condition_id": "echs-pension",
+          "attribute": "qualifying_cda_pension",
+          "operator": "eq",
+          "required_value": true,
+          "logic": "ALL_OF",
+          "applies_to": "ALL_APPLICANTS",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "The general eligibility rule requires a qualifying CDA service, disability or family pension.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-ECHS-02",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "MEDIUM",
+          "verification": "PARTIALLY_VERIFIED"
+        },
+        {
+          "condition_id": "echs-dependents",
+          "attribute": "dependent_eligibility",
+          "operator": "eq",
+          "required_value": true,
+          "logic": "ALL_OF",
+          "applies_to": "ALL_APPLICANTS",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "Dependents must meet the scheme's relationship, age, income and annual-validation rules.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-ECHS-03",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "MEDIUM",
+          "verification": "PARTIALLY_VERIFIED"
+        }
+      ],
+      "editorial_notes": {
+        "granularity_decision": "One record for ECHS as a Central Government medical scheme. It is separate from State-level ex-servicemen welfare cash grants and from the TN record that mentions ECHS as a provider.",
+        "deduplication_note": "Cross-link to tn-exservicemen-welfare, but do not merge: the Ministry of Defence controls ECHS membership, contributions, facilities and dependents.",
+        "open_questions": [
+          "Extract 15 September 2026 annual-validation PDF",
+          "Confirm if contribution tiers or exemptions changed after 2023",
+          "Review the master TN ex-servicemen record so ECHS is cross-linked rather than counted twice"
+        ],
+        "reviewer_notes": []
+      }
+    },
+    {
+      "id": "tn-bc-mbc-dnc-free-tools",
+      "identity": {
+        "name_en": "Tamil Nadu BC/MBC/DNC Free Tools Scheme — Motorised Sewing Machines and Brass Iron Boxes",
+        "name_ta": "பிற்படுத்தப்பட்டோர், மிகப் பிற்படுத்தப்பட்டோர் மற்றும் சீர்மரபினருக்கான இலவச தொழிற்கருவிகள்",
+        "name_ta_source": "RESEARCH_TRANSLATION",
+        "tamil_display_name_note": null,
+        "original_official_name": "Supply of Free Tools — BC/MBC/DNC Welfare Schemes",
+        "alternative_names": [
+          "Free sewing machine for BC/MBC/DNC",
+          "BC MBC DNC free tools",
+          "Free brass iron box scheme"
+        ],
+        "acronym": null,
+        "former_names": [],
+        "description_en": "Tamil Nadu in-kind livelihood assistance providing free motorised sewing machines and brass iron boxes to eligible BC, MBC and DNC beneficiaries.",
+        "overview_en": "The Backward Classes Welfare Department lists two free livelihood tools for eligible Tamil Nadu BC/MBC/DNC residents. A motorised sewing machine is for a person aged 20-45 with tailoring knowledge and annual income up to ₹1 lakh; a brass iron box is for a person at least 21 years old who actually works in laundry, with annual income up to ₹1 lakh and a one-per-family limit. The tools have no published cash-equivalent value on the current scheme page. Applications go to the District Backward Classes and Minorities Welfare Officer. Current availability, stock and application dates are not published. The candidate-register lead also mentioned free bicycles; those are not part of this record because the separate state Class 11 bicycle scheme already covers students of all communities.",
+        "overview_ta": "தமிழ்நாடு பிற்படுத்தப்பட்டோர் நலத்துறை தகுதியுள்ள BC/MBC/DNC பயனாளிகளுக்கு மோட்டார் தையல் இயந்திரம் மற்றும் பித்தளை இஸ்திரிப் பெட்டியை இலவசமாக வழங்குகிறது. தையல் இயந்திரத்திற்கு 20-45 வயது, தையல் அறிவு, ஆண்டு வருமானம் ₹1 லட்சத்திற்குள் இருக்க வேண்டும். பித்தளை பெட்டிக்கு சலவைத் தொழிலில் உண்மையாக ஈடுபட வேண்டும், வயது குறைந்தது 21, வருமானம் ₹1 லட்சத்திற்குள், குடும்பத்திற்கு ஒன்று. கருவிகளின் பண மதிப்பு வெளியிடப்படவில்லை. மாவட்ட பிற்படுத்தப்பட்டோர் மற்றும் சிறுபான்மையினர் நல அலுவலரிடம் விண்ணப்பிக்க வேண்டும். தற்போதைய இருப்பு/விண்ணப்ப காலம் வெளியிடப்படவில்லை."
+      },
+      "jurisdiction": {
+        "level": "TAMIL_NADU",
+        "geographic_applicability": "All of Tamil Nadu",
+        "urban_rural": "BOTH",
+        "tamil_nadu_access_note": null
+      },
+      "classification": {
+        "category": "Livelihood and Economic Development",
+        "subcategory": "In-kind tools for self-employment",
+        "scheme_type": [
+          "SUBSIDY_IN_KIND",
+          "ENTITLEMENT_IN_KIND"
+        ],
+        "target_beneficiary_groups": [
+          "Tamil Nadu natives belonging to Backward Classes (BC), Most Backward Classes (MBC) or Denotified Communities (DNC)",
+          "Tailors and laundry workers meeting the component-specific criteria"
+        ],
+        "operational_status": "OPERATIONAL",
+        "continuing_or_time_limited": "CONTINUING",
+        "parent_scheme": null,
+        "components": [],
+        "launch_date": null,
+        "rules_year": "Official BC Welfare scheme page accessed 2026-12-18; scheme-page text undated"
+      },
+      "description": {
+        "en": "Tamil Nadu in-kind livelihood assistance providing free motorised sewing machines and brass iron boxes to eligible BC, MBC and DNC beneficiaries.",
+        "ta": "தமிழ்நாடு பிற்படுத்தப்பட்டோர் நலத்துறை தகுதியுள்ள BC/MBC/DNC பயனாளிகளுக்கு மோட்டார் தையல் இயந்திரம் மற்றும் பித்தளை இஸ்திரிப் பெட்டியை இலவசமாக வழங்குகிறது. தையல் இயந்திரத்திற்கு 20-45 வயது, தையல் அறிவு, ஆண்டு வருமானம் ₹1 லட்சத்திற்குள் இருக்க வேண்டும். பித்தளை பெட்டிக்கு சலவைத் தொழிலில் உண்மையாக ஈடுபட வேண்டும், வயது குறைந்தது 21, வருமானம் ₹1 லட்சத்திற்குள், குடும்பத்திற்கு ஒன்று. கருவிகளின் பண மதிப்பு வெளியிடப்படவில்லை. மாவட்ட பிற்படுத்தப்பட்டோர் மற்றும் சிறுபான்மையினர் நல அலுவலரிடம் விண்ணப்பிக்க வேண்டும். தற்போதைய இருப்பு/விண்ணப்ப காலம் வெளியிடப்படவில்லை.",
+        "ta_name_source": "RESEARCH_TRANSLATION",
+        "translation_review_required": true
+      },
+      "benefits": {
+        "summary_en": "A free motorised sewing machine or brass iron box, subject to separate occupational, age, income and prior-benefit rules. No cash allowance or fixed unit price is stated.",
+        "summary_ta": "தொழில், வயது, வருமானம் மற்றும் முன் நலன் பெற்றதற்கான தனித்தனி நிபந்தனைகளுக்கு உட்பட்டு இலவச மோட்டார் தையல் இயந்திரம் அல்லது பித்தளை இஸ்திரிப் பெட்டி. பணத் தொகை அல்லது கருவி விலை குறிப்பிடப்படவில்லை.",
+        "amounts": [],
+        "benefit_components": [
+          {
+            "component": "Motorised sewing machine",
+            "amount_value": null,
+            "amount_display": "One free motorised sewing machine; the current page does not publish a cash-equivalent value.",
+            "frequency": "ONE_TIME",
+            "conditions": "Age 20-45; tailoring knowledge; annual income up to ₹1 lakh; must not have benefited through the Social Welfare Department.",
+            "fact_status": "PARTIALLY_VERIFIED"
+          },
+          {
+            "component": "Brass iron box",
+            "amount_value": null,
+            "amount_display": "One free brass iron box; the current page does not publish a cash-equivalent value.",
+            "frequency": "ONE_TIME",
+            "conditions": "Laundry worker; age at least 21; annual income up to ₹1 lakh; one person per family.",
+            "fact_status": "PARTIALLY_VERIFIED"
+          }
+        ],
+        "proposed_changes": [],
+        "not_provided": [
+          "No bicycle is recorded here; the universal Class 11 state bicycle scheme is separate.",
+          "No cash-equivalent value or 2026-27 district allotment is published on the current page."
+        ],
+        "important_limitations": [
+          "Application depends on district-level availability; a listed scheme does not guarantee a tool is currently in stock.",
+          "The sewing machine and brass iron box have different eligibility tests.",
+          "This record is not the Adi Dravidar/Tribal free sewing-machine scheme (adw-free-sewing-machines)."
+        ],
+        "combinable_with_other_schemes": null
+      },
+      "eligibility": {
+        "summary_en": "Tamil Nadu native from BC/MBC/DNC; the applicant must qualify for the selected tool component and apply through the district welfare office.",
+        "summary_ta": "தமிழ்நாடு பூர்வீக BC/MBC/DNC நபர்; தேர்ந்தெடுக்கப்படும் கருவிக்கான தனி நிபந்தனைகளைப் பூர்த்தி செய்து மாவட்ட நல அலுவலகத்தில் விண்ணப்பிக்க வேண்டும்.",
+        "criteria": [
+          {
+            "criterion": "BC/MBC/DNC community and Tamil Nadu nativity",
+            "requirement_en": "The applicant must belong to BC, MBC or DNC communities eligible for Tamil Nadu welfare schemes and be a Tamil Nadu native.",
+            "requirement_ta": null,
+            "mandatory": true,
+            "fact_status": "VERIFIED",
+            "source_ref": "SRC-T6-BCTOOLS-01"
+          },
+          {
+            "criterion": "Sewing machine component",
+            "requirement_en": "Age 20-45, tailoring knowledge, annual income up to ₹1 lakh, and no prior benefit under the Social Welfare Department sewing-machine scheme.",
+            "requirement_ta": null,
+            "mandatory": true,
+            "fact_status": "VERIFIED",
+            "source_ref": "SRC-T6-BCTOOLS-01"
+          },
+          {
+            "criterion": "Brass iron box component",
+            "requirement_en": "Age at least 21, actually engaged in laundry, annual income up to ₹1 lakh, and only one recipient per family.",
+            "requirement_ta": null,
+            "mandatory": true,
+            "fact_status": "VERIFIED",
+            "source_ref": "SRC-T6-BCTOOLS-01"
+          }
+        ],
+        "unknown_criteria": [
+          "Current district-wise allotment and stock",
+          "Whether a past beneficiary can reapply after a time interval",
+          "2026-27 application dates and unit specifications"
+        ]
+      },
+      "exclusions": {
+        "summary_en": "Applicants outside the eligible BC/MBC/DNC communities, above the income ceiling, outside the component age limits, or not engaged in the relevant occupation are excluded.",
+        "summary_ta": null,
+        "items": [
+          {
+            "exclusion_en": "Sewing-machine applicant aged under 20 or over 45, without tailoring knowledge, over ₹1 lakh annual income, or previously benefited through the Social Welfare Department",
+            "exclusion_ta": null,
+            "basis": "EXPLICIT",
+            "source_ref": "SRC-T6-BCTOOLS-01"
+          },
+          {
+            "exclusion_en": "Brass iron box applicant below age 21, not engaged in laundry, over ₹1 lakh annual income, or a second recipient in the family",
+            "exclusion_ta": null,
+            "basis": "EXPLICIT",
+            "source_ref": "SRC-T6-BCTOOLS-01"
+          }
+        ]
+      },
+      "documents": [
+        {
+          "document_id": "tamil-nadu-community-certificate",
+          "name_en": "Tamil Nadu community certificate",
+          "name_ta": null,
+          "requirement": "MANDATORY",
+          "applies_to": null,
+          "purpose": "Verify BC/MBC/DNC category",
+          "alternative_accepted": null,
+          "copy_requirement": "PHOTOCOPY",
+          "issuing_authority": null,
+          "validity_requirement": null,
+          "source_ref": "SRC-T6-BCTOOLS-01"
+        },
+        {
+          "document_id": "income-certificate",
+          "name_en": "Income certificate",
+          "name_ta": null,
+          "requirement": "MANDATORY",
+          "applies_to": null,
+          "purpose": "Verify annual income up to ₹1 lakh",
+          "alternative_accepted": null,
+          "copy_requirement": "ORIGINAL",
+          "issuing_authority": "Competent Revenue Authority",
+          "validity_requirement": null,
+          "source_ref": "SRC-T6-BCTOOLS-01"
+        },
+        {
+          "document_id": "age-proof",
+          "name_en": "Age proof",
+          "name_ta": null,
+          "requirement": "MANDATORY",
+          "applies_to": null,
+          "purpose": "Verify tool-specific age condition",
+          "alternative_accepted": null,
+          "copy_requirement": "PHOTOCOPY",
+          "issuing_authority": null,
+          "validity_requirement": null,
+          "source_ref": "SRC-T6-BCTOOLS-01"
+        },
+        {
+          "document_id": "proof-of-tailoring-knowledge",
+          "name_en": "Proof of tailoring knowledge",
+          "name_ta": null,
+          "requirement": "CONDITIONAL",
+          "applies_to": null,
+          "purpose": "Sewing-machine component",
+          "alternative_accepted": null,
+          "copy_requirement": "NOT_SPECIFIED",
+          "issuing_authority": null,
+          "validity_requirement": null,
+          "source_ref": "SRC-T6-BCTOOLS-01"
+        },
+        {
+          "document_id": "proof-of-laundry-occupation",
+          "name_en": "Proof of laundry occupation",
+          "name_ta": null,
+          "requirement": "CONDITIONAL",
+          "applies_to": null,
+          "purpose": "Brass iron box component",
+          "alternative_accepted": null,
+          "copy_requirement": "NOT_SPECIFIED",
+          "issuing_authority": null,
+          "validity_requirement": null,
+          "source_ref": "SRC-T6-BCTOOLS-01"
+        }
+      ],
+      "application_process": {
+        "channel_type": "DEPARTMENT_OFFICE",
+        "official_urls": [
+          "https://bcmbcmw.tn.gov.in/welfschemes.htm"
+        ],
+        "steps_en": [
+          "Choose the applicable component: motorised sewing machine or brass iron box.",
+          "Check that you meet its specific age, income and occupation conditions.",
+          "Apply through the District Backward Classes and Minorities Welfare Officer and ask whether stock and applications are currently open.",
+          "Submit the documents specified by the district office; retain an acknowledgement."
+        ],
+        "steps_ta": [],
+        "approval_authority": "District Collector with the District Backward Classes and Minorities Welfare Officer",
+        "disbursement": "In-kind tool supplied free; no cash payment is described.",
+        "tracking": "District Backward Classes and Minorities Welfare Office.",
+        "grievance": "District Backward Classes and Minorities Welfare Office / Commissionerate.",
+        "url_verification": "VERIFIED_LIVE"
+      },
+      "deadlines": {
+        "open_throughout_year": null,
+        "current_window": "No 2026-27 application window or district stock status is published on the scheme page.",
+        "window_source_ref": "SRC-T6-BCTOOLS-01",
+        "renewal_required": false,
+        "renewal_detail": null,
+        "deadline_confidence": "UNKNOWN"
+      },
+      "department": {
+        "ministry": null,
+        "department": "Backward Classes, Most Backward Classes and Minorities Welfare Department, Government of Tamil Nadu",
+        "implementing_agency": "District Collector and District Backward Classes and Minorities Welfare Officer",
+        "directorate_or_board": "Directorate of Backward Classes Welfare / Directorate of Most Backward Classes and Denotified Communities Welfare",
+        "district_office": "District Backward Classes and Minorities Welfare Officer, Collectorate",
+        "helpline": null,
+        "email": null,
+        "website": "https://bcmbcmw.tn.gov.in/",
+        "grievance_portal": null,
+        "contact_verification": "VERIFIED_OFFICIAL"
+      },
+      "sources": [
+        {
+          "source_id": "SRC-T6-BCTOOLS-01",
+          "title": "Welfare Schemes — Free Tools and economic-development benefits",
+          "issuing_authority": "Backward Classes, Most Backward Classes and Minorities Welfare Department, Government of Tamil Nadu",
+          "url": "https://bcmbcmw.tn.gov.in/welfschemes.htm",
+          "source_type": "OFFICIAL_DEPARTMENT_WEBPAGE",
+          "publication_date": null,
+          "last_updated_date": null,
+          "accessed_date": "2026-12-18",
+          "is_official": true,
+          "evidence_strength": "MODERATE",
+          "claims_supported": [
+            "BC/MBC/DNC beneficiaries may receive free brass iron boxes and sewing machines",
+            "Brass iron box: income ceiling ₹1 lakh, engaged in laundry, minimum age 21 and one per family",
+            "Sewing machine: income ceiling ₹1 lakh, age 20-45, tailoring knowledge and not previously benefited through Social Welfare Department",
+            "Applications are submitted to the district BC and Minorities Welfare Officer"
+          ],
+          "relevant_section": null,
+          "limitations": "The official page provides no current 2026-27 stock, unit cost, target number or application window; the scheme text itself is undated."
+        },
+        {
+          "source_id": "SRC-T6-BCTOOLS-02",
+          "title": "BC/MBC/DNC Welfare Department Policy Note 2023-24 — Economic Development Schemes",
+          "issuing_authority": "Government of Tamil Nadu, Backward Classes, Most Backward Classes and Minorities Welfare Department",
+          "url": "https://bcmbcmw.tn.gov.in/pdf/bcmbc_e_pn_2023_24.pdf",
+          "source_type": "POLICY_NOTE",
+          "publication_date": null,
+          "last_updated_date": null,
+          "accessed_date": "2026-12-18",
+          "is_official": true,
+          "evidence_strength": "MODERATE",
+          "claims_supported": [
+            "Motorized sewing machines and brass iron boxes are free in-kind economic-development assistance",
+            "The department separately funds modern laundry and readymade garment group units",
+            "2023-24 allocation for sewing machines and garments units"
+          ],
+          "relevant_section": null,
+          "limitations": "Budget and outputs are dated 2023-24; used to confirm programme identity, not a 2026-27 quota or application window."
+        }
+      ],
+      "verification": {
+        "status": "PARTIALLY_VERIFIED",
+        "qa_result": "ACCEPTED_WITH_LIMITATIONS",
+        "urimai_review_date": "2026-12-18",
+        "next_review_due": "2027-03-31",
+        "confidence_notes": [
+          "The BC Welfare Department's current scheme page confirms the two free in-kind tools and component-specific eligibility.",
+          "The 2023-24 policy note confirms the tools are a continuing department programme but cannot prove current district stock.",
+          "The original candidate also mentioned bicycles; the universal Class 11 scheme already covers all communities, so bicycles are intentionally excluded from this record."
+        ],
+        "evidence_gaps": [
+          "Current 2026-27 district stock, number of machines/boxes, unit specifications and application window",
+          "Whether the site has a new Government Order or yearly circular after the 2023-24 policy note",
+          "Current re-application interval for a prior sewing-machine beneficiary"
+        ],
+        "conflicts": [],
+        "superseded_rules": []
+      },
+      "translations": {
+        "title_ta": "பிற்படுத்தப்பட்டோர், மிகப் பிற்படுத்தப்பட்டோர் மற்றும் சீர்மரபினருக்கான இலவச தொழிற்கருவிகள்",
+        "short_description_ta": null,
+        "benefits_ta": [],
+        "eligibility_ta": [],
+        "exclusions_ta": [],
+        "documents_ta": [],
+        "application_steps_ta": [],
+        "warnings_ta": [],
+        "next_step_ta": null,
+        "review_flags": [
+          "Tamil content requires review"
+        ]
+      },
+      "citizen_answers": {
+        "what_is_it": {
+          "en": "A free in-kind livelihood tool scheme for eligible BC/MBC/DNC residents: a motorised sewing machine or brass iron box.",
+          "ta": "தகுதியுள்ள BC/MBC/DNC நபர்களுக்கு மோட்டார் தையல் இயந்திரம் அல்லது பித்தளை இஸ்திரிப் பெட்டி வழங்கும் இலவச கருவித் திட்டம்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "who_is_it_for": {
+          "en": "Tailoring workers aged 20-45 for the sewing machine; laundry workers aged 21 or above for the iron box; income up to ₹1 lakh.",
+          "ta": "தையல் இயந்திரத்திற்கு 20-45 வயது தையல் அறிவுள்ளவர்; இஸ்திரிப் பெட்டிக்கு 21 வயதுக்கு மேற்பட்ட சலவைத் தொழிலாளர்; வருமானம் ₹1 லட்சம் வரை.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "what_you_get": {
+          "en": "One free tool, if approved and available in the district.",
+          "ta": "மாவட்டத்தில் இருப்பு மற்றும் ஒப்புதல் இருந்தால் ஒரு இலவச கருவி.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "conditions": {
+          "en": "The two tools have different age, occupation and previous-benefit conditions.",
+          "ta": "இரு கருவிகளுக்கும் வயது, தொழில், முன் நலன் நிபந்தனைகள் வேறுபடும்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "who_cannot_apply": {
+          "en": "Applicants outside BC/MBC/DNC, above the income ceiling or outside the tool's age/occupation criteria.",
+          "ta": "BC/MBC/DNC அல்லாதவர், வருமான வரம்பை மீறியவர் அல்லது கருவிக்கான வயது/தொழில் நிபந்தனைகளைப் பூர்த்தி செய்யாதவர்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "documents_needed": {
+          "en": "Community, income and age proof, plus proof of tailoring knowledge or laundry work as applicable.",
+          "ta": "சமூக, வருமான, வயது சான்றுகள்; பொருந்துமிடத்தில் தையல் அறிவு அல்லது சலவைத் தொழில் சான்று.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "where_to_apply": {
+          "en": "District Backward Classes and Minorities Welfare Officer.",
+          "ta": "மாவட்ட பிற்படுத்தப்பட்டோர் மற்றும் சிறுபான்மையினர் நல அலுவலர்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "deadline": {
+          "en": "No current annual window is published; ask the district office about stock and dates.",
+          "ta": "தற்போதைய ஆண்டு விண்ணப்பக் காலம் வெளியிடப்படவில்லை; இருப்பு மற்றும் தேதியை மாவட்ட அலுவலகத்தில் கேளுங்கள்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "verify_before_applying": {
+          "en": "Confirm current stock and the exact proof required; this page does not publish a cash value or quota.",
+          "ta": "தற்போதைய இருப்பு மற்றும் தேவையான சான்றுகளை உறுதிப்படுத்தவும்; பண மதிப்பு அல்லது ஒதுக்கீடு வெளியிடப்படவில்லை.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        }
+      },
+      "eligibility_rules": [
+        {
+          "condition_id": "bc-tools-community",
+          "attribute": "community",
+          "operator": "in",
+          "required_value": [
+            "BC",
+            "MBC",
+            "DNC"
+          ],
+          "logic": "ALL_OF",
+          "applies_to": "ALL_APPLICANTS",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "Tamil Nadu BC/MBC/DNC community and nativity rules apply.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-BCTOOLS-01",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "HIGH",
+          "verification": "VERIFIED"
+        },
+        {
+          "condition_id": "sewing-machine-age",
+          "attribute": "age_years",
+          "operator": "between",
+          "required_value": [
+            20,
+            45
+          ],
+          "logic": "ALL_OF",
+          "applies_to": "SEWING_MACHINE",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "For the sewing-machine component only.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-BCTOOLS-01",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "HIGH",
+          "verification": "VERIFIED"
+        },
+        {
+          "condition_id": "sewing-machine-income",
+          "attribute": "annual_family_income_inr",
+          "operator": "lte",
+          "required_value": 100000,
+          "logic": "ALL_OF",
+          "applies_to": "SEWING_MACHINE",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "Income ceiling for the sewing-machine component.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-BCTOOLS-01",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "HIGH",
+          "verification": "VERIFIED"
+        },
+        {
+          "condition_id": "iron-box-age",
+          "attribute": "age_years",
+          "operator": "gte",
+          "required_value": 21,
+          "logic": "ALL_OF",
+          "applies_to": "BRASS_IRON_BOX",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "For the brass iron box component only.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-BCTOOLS-01",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "HIGH",
+          "verification": "VERIFIED"
+        },
+        {
+          "condition_id": "iron-box-laundry-work",
+          "attribute": "laundry_occupation",
+          "operator": "eq",
+          "required_value": true,
+          "logic": "ALL_OF",
+          "applies_to": "BRASS_IRON_BOX",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "Applicant must actually work in laundry.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-BCTOOLS-01",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "HIGH",
+          "verification": "VERIFIED"
+        }
+      ],
+      "editorial_notes": {
+        "granularity_decision": "One record for the official Free Tools programme because the department publishes sewing machines and brass iron boxes under one supply-of-tools category and common district application route; the different component rules are explicit. A separate class-11 bicycle scheme remains separate.",
+        "deduplication_note": "Not adw-free-sewing-machines, which targets Adi Dravidar/Tribal/converted-Christian women under a different department. The bicycle component of the candidate lead is already covered by tn-free-bicycle-class-11 and adw-free-bicycle-school and is not repeated here.",
+        "open_questions": [
+          "Current 2026-27 district stock/quotas",
+          "Whether prior sewing-machine recipients may reapply after a waiting period",
+          "Exact tool specifications and current purchase value"
+        ],
+        "reviewer_notes": []
+      }
+    },
+    {
+      "id": "national-overseas-scholarship-st",
+      "identity": {
+        "name_en": "National Overseas Scholarship (NOS) for Scheduled Tribe Candidates",
+        "name_ta": "பழங்குடியினருக்கான தேசிய வெளிநாட்டுக் கல்வி உதவித்தொகை",
+        "name_ta_source": "RESEARCH_TRANSLATION",
+        "tamil_display_name_note": null,
+        "original_official_name": "National Overseas Scholarship Scheme (NOS) for ST candidates",
+        "alternative_names": [
+          "National Overseas Scholarship for ST Students",
+          "NOS for ST",
+          "NOS-ST 2026-27"
+        ],
+        "acronym": "NOS-ST",
+        "former_names": [],
+        "description_en": "A Central Sector scholarship of the Ministry of Tribal Affairs for eligible Scheduled Tribe students pursuing Master's or PhD study abroad.",
+        "overview_en": "The 2026-27 NOS-ST cycle provides 20 awards (17 for ST candidates and 3 for PVTGs); six places are earmarked for women. For this cycle, the current FAQ and amendment allow only full-time Master's and PhD study at universities in the top 1,000 QS ranking. Applicants need 55% in the qualifying degree, family income no more than ₹6 lakh, and age no more than 32 for a Master's or 35 for a PhD as of 1 July 2026. One child per family and one award per person are allowed. A 14 July 2026 amendment removed postdoctoral study and changed the first priority to applicants with a top-1,000 QS offer who have not joined by the application date; eligible remaining places may be filled by expert interview. The 2026-27 result dated 14 December provisionally lists 20 candidates. The application cycle is closed. The scheme is separate from the Ministry of Social Justice NOS-SC etc. and Tamil Nadu's Annal Ambedkar scholarship.",
+        "overview_ta": "2026-27 சுழற்சியில் 20 விருதுகள் (17 ST, 3 PVTG); 6 இடங்கள் பெண்களுக்கு ஒதுக்கப்பட்டுள்ளன. தற்போதைய FAQ/திருத்தத்தின்படி முதுகலை மற்றும் முனைவர் படிப்புகள் மட்டுமே; QS முதல் 1000 பல்கலைக்கழகங்கள்; தகுதி பட்டத்தில் 55%; குடும்ப வருமானம் ₹6 லட்சத்திற்குள்; 1-7-2026 அன்று முதுகலைக்கு 32 வயது, முனைவருக்கு 35 வயது உச்சம். ஒரு குடும்பத்தில் ஒரு குழந்தை, ஒருவருக்கு ஒருமுறை. 14-7-2026 திருத்தம் பிந்தைய முனைவர் படிப்பை நீக்கி, சேர்ந்துவிடாத QS offer பெற்றோருக்கு முதல் முன்னுரிமை அளித்தது. 14 டிசம்பர் 2026 முடிவு 20 பேரை தற்காலிகமாகத் தேர்வு செய்தது. விண்ணப்பச் சுழற்சி முடிந்தது."
+      },
+      "jurisdiction": {
+        "level": "CENTRAL",
+        "geographic_applicability": "All India",
+        "urban_rural": "BOTH",
+        "tamil_nadu_access_note": "Tamil Nadu applicants use the same scheme rules as applicants elsewhere in India."
+      },
+      "classification": {
+        "category": "Education",
+        "subcategory": "Overseas higher-education scholarship for Scheduled Tribes",
+        "scheme_type": [
+          "SCHOLARSHIP",
+          "FINANCIAL_ASSISTANCE"
+        ],
+        "target_beneficiary_groups": [
+          "Scheduled Tribe students",
+          "Particularly Vulnerable Tribal Groups (PVTG) students",
+          "Women candidates within the earmarked share"
+        ],
+        "operational_status": "SEASONAL",
+        "continuing_or_time_limited": "CONTINUING",
+        "parent_scheme": null,
+        "components": [
+          "Master's Degree",
+          "PhD"
+        ],
+        "launch_date": "1954-04-01",
+        "rules_year": "NOS-ST selection year 2026-27; amended guidelines effective from 2026-27"
+      },
+      "description": {
+        "en": "A Central Sector scholarship of the Ministry of Tribal Affairs for eligible Scheduled Tribe students pursuing Master's or PhD study abroad.",
+        "ta": "2026-27 சுழற்சியில் 20 விருதுகள் (17 ST, 3 PVTG); 6 இடங்கள் பெண்களுக்கு ஒதுக்கப்பட்டுள்ளன. தற்போதைய FAQ/திருத்தத்தின்படி முதுகலை மற்றும் முனைவர் படிப்புகள் மட்டுமே; QS முதல் 1000 பல்கலைக்கழகங்கள்; தகுதி பட்டத்தில் 55%; குடும்ப வருமானம் ₹6 லட்சத்திற்குள்; 1-7-2026 அன்று முதுகலைக்கு 32 வயது, முனைவருக்கு 35 வயது உச்சம். ஒரு குடும்பத்தில் ஒரு குழந்தை, ஒருவருக்கு ஒருமுறை. 14-7-2026 திருத்தம் பிந்தைய முனைவர் படிப்பை நீக்கி, சேர்ந்துவிடாத QS offer பெற்றோருக்கு முதல் முன்னுரிமை அளித்தது. 14 டிசம்பர் 2026 முடிவு 20 பேரை தற்காலிகமாகத் தேர்வு செய்தது. விண்ணப்பச் சுழற்சி முடிந்தது.",
+        "ta_name_source": "RESEARCH_TRANSLATION",
+        "translation_review_required": true
+      },
+      "benefits": {
+        "summary_en": "Actual tuition and eligible fees, annual maintenance allowance (USD 15,400 outside the UK / GBP 9,900 in the UK), contingency/equipment allowance (USD 1,532 / GBP 1,116), visa and poll-tax fees where applicable, medical insurance, economy-class airfare and incidental journey costs, subject to the current scheme rules and sanctioned course duration.",
+        "summary_ta": "உண்மையான கல்விக் கட்டணம், ஆண்டுதோறும் பராமரிப்பு உதவித்தொகை, கூடுதல் கல்விச் செலவு, விசா/காப்பீடு/விமானப் பயணம் உள்ளிட்ட அனுமதிக்கப்பட்ட செலவுகள்; நடப்பு வழிகாட்டுதலுக்கும் அனுமதிக்கப்பட்ட படிப்பு காலத்திற்கும் உட்பட்டு.",
+        "amounts": [],
+        "benefit_components": [
+          {
+            "component": "Tuition and compulsory fees",
+            "amount_value": null,
+            "amount_display": "Actual tuition and other eligible fees paid under the scheme rules.",
+            "frequency": "ANNUAL",
+            "conditions": "Foreign institution admission and sanctioned award.",
+            "fact_status": "VERIFIED"
+          },
+          {
+            "component": "Maintenance allowance",
+            "amount_value": null,
+            "amount_display": "USD 15,400 per year in the US / most countries; GBP 9,900 per year in the UK.",
+            "frequency": "ANNUAL",
+            "conditions": "Paid through Indian Missions; linked to study and progress conditions.",
+            "fact_status": "VERIFIED"
+          },
+          {
+            "component": "Contingency and equipment",
+            "amount_value": null,
+            "amount_display": "USD 1,532 per year (US) / GBP 1,116 per year (UK).",
+            "frequency": "ANNUAL",
+            "conditions": "Allowable study-related costs under the scheme.",
+            "fact_status": "VERIFIED"
+          },
+          {
+            "component": "Other eligible expenses",
+            "amount_value": null,
+            "amount_display": "Visa fees, poll tax where applicable, medical insurance, economy-class airfare and incidental journey expenses under scheme rules.",
+            "frequency": "ONE_TIME",
+            "conditions": "Subject to Mission approval and current guidelines.",
+            "fact_status": "VERIFIED"
+          }
+        ],
+        "proposed_changes": [],
+        "not_provided": [],
+        "important_limitations": [
+          "Under the 2026-27 amendment, postdoctoral study is not covered; do not reuse older guideline text that included postdoctoral study.",
+          "The 2026-27 result is provisional, not a guarantee of final award or payment.",
+          "Applicants already joined abroad are ineligible; no advance payment is provided before joining and award confirmation.",
+          "The advertised 2026-27 cycle is closed; no 2027-28 dates were found."
+        ],
+        "combinable_with_other_schemes": "A second government or institutional scholarship for the same course is not allowed; current FAQ says only one scholarship may be availed."
+      },
+      "eligibility": {
+        "summary_en": "An ST applicant seeking full-time Master's or PhD study abroad at a top-1,000 QS institution, meeting the 55% qualifying marks, age, ₹6 lakh annual family-income and one-child/one-time rules for the selection year.",
+        "summary_ta": "வெளிநாட்டில் முழுநேர முதுகலை அல்லது முனைவர் படிப்புக்கு விண்ணப்பிக்கும் ST மாணவர்; 55% மதிப்பெண், வயது, ₹6 லட்ச குடும்ப வருமானம், ஒரு குழந்தை/ஒருமுறை விதிகள் பொருந்தும்.",
+        "criteria": [
+          {
+            "criterion": "ST community",
+            "requirement_en": "Applicant must be a Scheduled Tribe student; PVTG status is considered for the PVTG allocation.",
+            "requirement_ta": null,
+            "mandatory": true,
+            "fact_status": "VERIFIED",
+            "source_ref": "SRC-T6-NOSST-01"
+          },
+          {
+            "criterion": "Course and institution",
+            "requirement_en": "Full-time Master's or PhD abroad at a top-1,000 QS institution under 2026-27 rules.",
+            "requirement_ta": null,
+            "mandatory": true,
+            "fact_status": "VERIFIED",
+            "source_ref": "SRC-T6-NOSST-02"
+          },
+          {
+            "criterion": "Qualifying marks",
+            "requirement_en": "At least 55% or equivalent: Bachelor's degree for Master's; Master's degree for PhD.",
+            "requirement_ta": null,
+            "mandatory": true,
+            "fact_status": "VERIFIED",
+            "source_ref": "SRC-T6-NOSST-01"
+          },
+          {
+            "criterion": "Age",
+            "requirement_en": "Maximum 32 for Master's and 35 for PhD as of 1 July 2026.",
+            "requirement_ta": null,
+            "mandatory": true,
+            "fact_status": "VERIFIED",
+            "source_ref": "SRC-T6-NOSST-01"
+          },
+          {
+            "criterion": "Family income",
+            "requirement_en": "Total family income from all sources up to ₹6 lakh per year; FY 2025-26 certificate for the 2026-27 cycle.",
+            "requirement_ta": null,
+            "mandatory": true,
+            "fact_status": "VERIFIED",
+            "source_ref": "SRC-T6-NOSST-01"
+          },
+          {
+            "criterion": "One child and one award",
+            "requirement_en": "One child per family and one-time assistance for a candidate.",
+            "requirement_ta": null,
+            "mandatory": true,
+            "fact_status": "VERIFIED",
+            "source_ref": "SRC-T6-NOSST-01"
+          },
+          {
+            "criterion": "Not already joined",
+            "requirement_en": "Applicants who have already joined their overseas course are not eligible for this cycle.",
+            "requirement_ta": null,
+            "mandatory": true,
+            "fact_status": "VERIFIED",
+            "source_ref": "SRC-T6-NOSST-01"
+          }
+        ],
+        "unknown_criteria": [
+          "2027-28 age reference date, income year, QS cutoff and annual slot split are not yet notified",
+          "Final result confirmation and individual State/UT verification outcomes"
+        ]
+      },
+      "exclusions": {
+        "summary_en": "Undergraduate and postdoctoral courses, non-ST applicants, already-joined applicants, applicants above the income/age limits, or applicants taking another scholarship for the same course are excluded under current-cycle rules.",
+        "summary_ta": null,
+        "items": [
+          {
+            "exclusion_en": "Undergraduate study",
+            "exclusion_ta": null,
+            "basis": "EXPLICIT",
+            "source_ref": "SRC-T6-NOSST-01"
+          },
+          {
+            "exclusion_en": "Postdoctoral study for selection year 2026-27",
+            "exclusion_ta": null,
+            "basis": "EXPLICIT",
+            "source_ref": "SRC-T6-NOSST-02"
+          },
+          {
+            "exclusion_en": "Already joined the overseas course before applying",
+            "exclusion_ta": null,
+            "basis": "EXPLICIT",
+            "source_ref": "SRC-T6-NOSST-01"
+          },
+          {
+            "exclusion_en": "More than one applicant from a family or a repeat awardee",
+            "exclusion_ta": null,
+            "basis": "EXPLICIT",
+            "source_ref": "SRC-T6-NOSST-01"
+          }
+        ]
+      },
+      "documents": [
+        {
+          "document_id": "st-certificate",
+          "name_en": "ST certificate",
+          "name_ta": null,
+          "requirement": "MANDATORY",
+          "applies_to": null,
+          "purpose": "Confirm ST community; spelling must match latest Gazette notification",
+          "alternative_accepted": null,
+          "copy_requirement": "DIGITAL_UPLOAD",
+          "issuing_authority": null,
+          "validity_requirement": null,
+          "source_ref": "SRC-T6-NOSST-01"
+        },
+        {
+          "document_id": "date-of-birth-certificate",
+          "name_en": "Date-of-birth certificate",
+          "name_ta": null,
+          "requirement": "MANDATORY",
+          "applies_to": null,
+          "purpose": "Age eligibility",
+          "alternative_accepted": null,
+          "copy_requirement": "DIGITAL_UPLOAD",
+          "issuing_authority": null,
+          "validity_requirement": null,
+          "source_ref": "SRC-T6-NOSST-01"
+        },
+        {
+          "document_id": "fy-2025-26-annual-family-income-certific",
+          "name_en": "FY 2025-26 annual family income certificate",
+          "name_ta": null,
+          "requirement": "MANDATORY",
+          "applies_to": null,
+          "purpose": "2026-27 income ceiling; monthly certificate not accepted",
+          "alternative_accepted": null,
+          "copy_requirement": "DIGITAL_UPLOAD",
+          "issuing_authority": null,
+          "validity_requirement": null,
+          "source_ref": "SRC-T6-NOSST-01"
+        },
+        {
+          "document_id": "qualifying-degree-marksheets-and-cgpa-co",
+          "name_en": "Qualifying degree marksheets and CGPA conversion",
+          "name_ta": null,
+          "requirement": "MANDATORY",
+          "applies_to": null,
+          "purpose": "Verify 55% qualifying marks",
+          "alternative_accepted": null,
+          "copy_requirement": "DIGITAL_UPLOAD",
+          "issuing_authority": null,
+          "validity_requirement": null,
+          "source_ref": "SRC-T6-NOSST-01"
+        },
+        {
+          "document_id": "foreign-university-offer-letter",
+          "name_en": "Foreign university offer letter",
+          "name_ta": null,
+          "requirement": "MANDATORY",
+          "applies_to": null,
+          "purpose": "Confirm eligible course and QS institution",
+          "alternative_accepted": null,
+          "copy_requirement": "DIGITAL_UPLOAD",
+          "issuing_authority": null,
+          "validity_requirement": null,
+          "source_ref": "SRC-T6-NOSST-01"
+        },
+        {
+          "document_id": "pvtg-certificate",
+          "name_en": "PVTG certificate",
+          "name_ta": null,
+          "requirement": "CONDITIONAL",
+          "applies_to": "PVTG allocation",
+          "purpose": "Confirm PVTG category",
+          "alternative_accepted": null,
+          "copy_requirement": "DIGITAL_UPLOAD",
+          "issuing_authority": null,
+          "validity_requirement": null,
+          "source_ref": "SRC-T6-NOSST-01"
+        },
+        {
+          "document_id": "visa-and-student-id",
+          "name_en": "Visa and student ID",
+          "name_ta": null,
+          "requirement": "CONDITIONAL",
+          "applies_to": "Joined/selected candidates",
+          "purpose": "Award confirmation / joining",
+          "alternative_accepted": null,
+          "copy_requirement": "DIGITAL_UPLOAD",
+          "issuing_authority": null,
+          "validity_requirement": null,
+          "source_ref": "SRC-T6-NOSST-01"
+        }
+      ],
+      "application_process": {
+        "channel_type": "ONLINE_OFFICIAL_PORTAL",
+        "official_urls": [
+          "https://overseas.tribal.gov.in/",
+          "https://tribal.nic.in/Scholarship.aspx"
+        ],
+        "steps_en": [
+          "Use the National Overseas Scholarship Portal and DigiLocker as directed by the current-cycle manual.",
+          "Submit the ST/PVTG and income documents, degree marksheets, university offer and other required documents.",
+          "For 2026-27, eligible selection prioritized top-1,000 QS offer holders who had not joined by the application date; slots not filled could be allocated by expert interview.",
+          "Selected candidates submit post-selection documents and undergo verification through the State/UT; final assistance is disbursed through Indian Missions abroad.",
+          "The 2026-27 application and result cycle is closed; check the official portal for the next notification."
+        ],
+        "steps_ta": [],
+        "approval_authority": "Ministry of Tribal Affairs, Scholarship Division; candidate verification through State/UT; Indian Missions abroad disburse assistance",
+        "disbursement": "Through Indian Missions abroad; no advance payment before joining/final award documentation.",
+        "tracking": "National Overseas Scholarship portal and registered account.",
+        "grievance": "Ministry of Tribal Affairs grievance portal and the NOS portal grievance module.",
+        "url_verification": "VERIFIED_LIVE"
+      },
+      "deadlines": {
+        "open_throughout_year": false,
+        "current_window": "2026-27 application cycle closed. Original advertisement: 15 May-30 June 2026. Ministry landing page reports an extension to 15 July 2026; an earlier extension notice in the research corpus conflicts on the final July date. Result dated 14 December 2026 lists 20 provisional selections. No 2027-28 dates published as of 18 December 2026.",
+        "window_source_ref": "SRC-T6-NOSST-03",
+        "renewal_required": false,
+        "renewal_detail": "One-time award; no annual re-application for the same candidate.",
+        "deadline_confidence": "CONFLICTING_SOURCES"
+      },
+      "department": {
+        "ministry": "Ministry of Tribal Affairs, Government of India",
+        "department": "Scholarship Division",
+        "implementing_agency": "Ministry of Tribal Affairs; Indian Missions/Ministry of External Affairs for disbursement",
+        "directorate_or_board": null,
+        "district_office": null,
+        "helpline": null,
+        "email": null,
+        "website": "https://overseas.tribal.gov.in/",
+        "grievance_portal": "https://tribal.nic.in/Grievance/",
+        "contact_verification": "VERIFIED_OFFICIAL"
+      },
+      "sources": [
+        {
+          "source_id": "SRC-T6-NOSST-01",
+          "title": "FAQs for ST Students — National Overseas Scholarship Scheme 2026-27",
+          "issuing_authority": "Ministry of Tribal Affairs, Government of India",
+          "url": "https://tribal.nic.in/downloads/faqs/FAQsNOS2026-27.pdf",
+          "source_type": "OFFICIAL_FAQ",
+          "publication_date": null,
+          "last_updated_date": null,
+          "accessed_date": "2026-12-18",
+          "is_official": true,
+          "evidence_strength": "STRONG",
+          "claims_supported": [
+            "20 slots (17 ST, 3 PVTG) and six female slots",
+            "Master's and PhD only; no undergraduate or postdoctoral support",
+            "55% qualifying marks, age 32/35 as of 1 July 2026, income ceiling ₹6 lakh",
+            "One child per family and one-time award",
+            "Income certificate for FY 2025-26",
+            "Already joined applicants ineligible"
+          ],
+          "relevant_section": null,
+          "limitations": null
+        },
+        {
+          "source_id": "SRC-T6-NOSST-02",
+          "title": "Amendment to eligibility criteria and courses covered under NOS-ST from 2026-27",
+          "issuing_authority": "Ministry of Tribal Affairs, Government of India",
+          "url": "https://tribal.nic.in/downloads/guidelines/NOS/Amendment_NOS-2627.pdf",
+          "source_type": "GOVT_NOTIFICATION",
+          "publication_date": "2026-07-14",
+          "last_updated_date": null,
+          "accessed_date": "2026-12-18",
+          "is_official": true,
+          "evidence_strength": "STRONG",
+          "claims_supported": [
+            "Post-doctoral study removed for selection year 2026-27",
+            "First priority for top-1,000 QS offer holders who have not joined as of application date",
+            "QS-rank merit ordering, qualifying marks as tie-breaker",
+            "Remaining eligible slots may be filled through expert interview; GRE/GMAT/TOEFL preference",
+            "Selected candidates verified through State/UT"
+          ],
+          "relevant_section": null,
+          "limitations": "The official PDF is a scanned image; findings were checked with OCR."
+        },
+        {
+          "source_id": "SRC-T6-NOSST-03",
+          "title": "National Overseas Scholarship Scheme (NOS) for ST candidates — 2026-27 advertisement",
+          "issuing_authority": "Ministry of Tribal Affairs, Government of India",
+          "url": "https://tribal.nic.in/downloads/scholarship/NOS/Advertisement4InvitingApplicationsNOS2026-27.pdf",
+          "source_type": "GOVT_NOTIFICATION",
+          "publication_date": null,
+          "last_updated_date": null,
+          "accessed_date": "2026-12-18",
+          "is_official": true,
+          "evidence_strength": "STRONG",
+          "claims_supported": [
+            "20 slots for the selection year",
+            "Master's and PhD only under 2026-27 rules",
+            "Original application window listed as 15 May-30 June 2026",
+            "Applications through National Overseas Scholarship Portal"
+          ],
+          "relevant_section": null,
+          "limitations": "Scanned image OCR. Extension notices in the ministry portal conflict on the final July date; all 2026-27 dates are past."
+        },
+        {
+          "source_id": "SRC-T6-NOSST-04",
+          "title": "NOS Result 2026-27 — provisional selection list",
+          "issuing_authority": "Ministry of Tribal Affairs, Government of India",
+          "url": "https://tribal.nic.in/downloads/scholarship/NOS/NOS26-27FinalResult.pdf",
+          "source_type": "OFFICIAL_DEPARTMENT_WEBPAGE",
+          "publication_date": "2026-12-14",
+          "last_updated_date": null,
+          "accessed_date": "2026-12-18",
+          "is_official": true,
+          "evidence_strength": "STRONG",
+          "claims_supported": [
+            "Result dated 14 December 2026 lists 20 provisionally selected candidates",
+            "Provisional awards remain subject to verification and cancellation conditions"
+          ],
+          "relevant_section": null,
+          "limitations": "Scanned image OCR. Candidate names are not reproduced in this catalogue record."
+        },
+        {
+          "source_id": "SRC-T6-NOSST-05",
+          "title": "National Overseas Scholarship Scheme for Scheduled Tribe Students — 2026 update",
+          "issuing_authority": "Press Information Bureau, Government of India / Ministry of Tribal Affairs",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342523&reg=48&lang=2",
+          "source_type": "GOVT_PRESS_RELEASE",
+          "publication_date": "2026-11-27",
+          "last_updated_date": null,
+          "accessed_date": "2026-12-18",
+          "is_official": true,
+          "evidence_strength": "STRONG",
+          "claims_supported": [
+            "20 annual awards, 17 ST/3 PVTG and 30% earmarked for women",
+            "Top-1,000 QS eligibility and selection-priority criteria",
+            "Age, marks and ₹6 lakh income limits",
+            "Annual maintenance and contingency allowances and covered expenses",
+            "Disbursement through Indian Missions abroad"
+          ],
+          "relevant_section": null,
+          "limitations": null
+        },
+        {
+          "source_id": "SRC-T6-NOSST-06",
+          "title": "National Overseas Scholarship Portal — Ministry of Tribal Affairs",
+          "issuing_authority": "Ministry of Tribal Affairs, Government of India",
+          "url": "https://overseas.tribal.gov.in/",
+          "source_type": "OFFICIAL_SCHEME_PORTAL",
+          "publication_date": null,
+          "last_updated_date": "2026-12-05",
+          "accessed_date": "2026-12-18",
+          "is_official": true,
+          "evidence_strength": "STRONG",
+          "claims_supported": [
+            "Central Sector Scheme; application and DigiLocker portal",
+            "Current 2026-27 announcement and selection-year resources"
+          ],
+          "relevant_section": null,
+          "limitations": "The generic About page still contains a pre-2026 description mentioning postdoctoral study; the 2026-27 amendment and FAQ govern this cycle."
+        }
+      ],
+      "verification": {
+        "status": "VERIFIED",
+        "qa_result": "ACCEPTED_WITH_LIMITATIONS",
+        "urimai_review_date": "2026-12-18",
+        "next_review_due": "2027-03-31",
+        "confidence_notes": [
+          "The 2026-27 FAQ, amendment and result were directly downloaded and OCR-reviewed; the 2026-27 result is dated 14 December 2026.",
+          "The PIB release of 27 November 2026 supplies current selection and financial-assistance details.",
+          "The generic portal About page still mentions postdoctoral study; the cycle-specific 2026-27 amendment and FAQ supersede it."
+        ],
+        "evidence_gaps": [
+          "Final extension deadline in July 2026: Ministry portal landing text reports 15 July; a conflicting extension date was recorded earlier. All 2026-27 dates have passed.",
+          "The original scanned advertisement and result were OCR-reviewed; keep the PDFs with the source record.",
+          "A current amount-by-country table in a standalone 2026-27 scheme guideline was not retrieved; current amounts are supported by the 27 November 2026 PIB backgrounder and portal FAQ.",
+          "The result is provisional; confirmation depends on state/UT and document verification."
+        ],
+        "conflicts": [],
+        "superseded_rules": []
+      },
+      "translations": {
+        "title_ta": "பழங்குடியினருக்கான தேசிய வெளிநாட்டுக் கல்வி உதவித்தொகை",
+        "short_description_ta": null,
+        "benefits_ta": [],
+        "eligibility_ta": [],
+        "exclusions_ta": [],
+        "documents_ta": [],
+        "application_steps_ta": [],
+        "warnings_ta": [],
+        "next_step_ta": null,
+        "review_flags": [
+          "Tamil content requires review"
+        ]
+      },
+      "citizen_answers": {
+        "what_is_it": {
+          "en": "A Central Sector scholarship for ST students to pursue Master's or PhD courses abroad.",
+          "ta": "வெளிநாட்டில் முதுகலை அல்லது முனைவர் படிப்பிற்கு ST மாணவர்களுக்கான மத்திய அரசு உதவித்தொகை.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "who_is_it_for": {
+          "en": "Eligible ST students, including PVTG candidates, meeting the current-year academic, age, income and admission rules.",
+          "ta": "நடப்பு ஆண்டின் கல்வி, வயது, வருமானம், சேர்க்கை விதிகளைப் பூர்த்தி செய்யும் ST/PVTG மாணவர்கள்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "what_you_get": {
+          "en": "Tuition and eligible maintenance, contingency, travel, visa and insurance costs under the scheme limits.",
+          "ta": "திட்ட வரம்பிற்குள் கல்விக் கட்டணம், பராமரிப்பு, கூடுதல் கல்விச் செலவு, பயணம், விசா, காப்பீடு.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "conditions": {
+          "en": "For 2026-27: Master's/PhD only, top-1,000 QS institution, 55% marks, income up to ₹6 lakh and age at most 32/35 as of 1 July 2026.",
+          "ta": "2026-27: முதுகலை/முனைவர் மட்டும்; QS முதல் 1000; 55%; வருமானம் ₹6 லட்சம் வரை; 1-7-2026 அன்று வயது 32/35 உச்சம்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "who_cannot_apply": {
+          "en": "Applicants already joined abroad, undergraduate or postdoctoral applicants for 2026-27, or those outside the community/age/income/marks rules.",
+          "ta": "ஏற்கனவே வெளிநாட்டில் சேர்ந்தவர்கள், 2026-27க்கு இளங்கலை/பிந்தைய முனைவர் விண்ணப்பங்கள், அல்லது தகுதி விதிகளை மீறுவோர்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "documents_needed": {
+          "en": "ST/PVTG proof, DOB, FY 2025-26 income certificate, degree marksheets, offer letter, and current-cycle portal checklist.",
+          "ta": "ST/PVTG சான்று, பிறந்த தேதி, 2025-26 வருமானச் சான்று, பட்ட மதிப்பெண், offer letter மற்றும் நடப்பு பட்டியல்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "where_to_apply": {
+          "en": "National Overseas Scholarship Portal; applications were online only and the 2026-27 cycle is closed.",
+          "ta": "தேசிய வெளிநாட்டுக் கல்வி உதவித்தொகை இணையதளம்; விண்ணப்பம் இணையத்தில் மட்டும், 2026-27 சுழற்சி முடிந்தது.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "deadline": {
+          "en": "The 2026-27 application cycle is closed; no 2027-28 dates have been announced.",
+          "ta": "2026-27 விண்ணப்பம் முடிந்தது; 2027-28 தேதிகள் அறிவிக்கப்படவில்லை.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "verify_before_applying": {
+          "en": "Ignore older page text that still lists postdoctoral study; the 2026-27 amendment removed it. Confirm next-cycle rules and dates on the Ministry portal.",
+          "ta": "பிந்தைய முனைவர் படிப்பு எனக் கூறும் பழைய பக்கங்களை நம்ப வேண்டாம்; 2026-27 திருத்தம் அதை நீக்கியது. அடுத்த ஆண்டின் விதிகளை உறுதிப்படுத்தவும்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        }
+      },
+      "eligibility_rules": [
+        {
+          "condition_id": "nosst-st",
+          "attribute": "community",
+          "operator": "eq",
+          "required_value": "ST",
+          "logic": "ALL_OF",
+          "applies_to": "ALL_APPLICANTS",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "Applicant must belong to a Scheduled Tribe; PVTG applicants are in the earmarked PVTG share.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-NOSST-01",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "HIGH",
+          "verification": "VERIFIED"
+        },
+        {
+          "condition_id": "nosst-level",
+          "attribute": "course_level",
+          "operator": "in",
+          "required_value": [
+            "MASTERS",
+            "PHD"
+          ],
+          "logic": "ALL_OF",
+          "applies_to": "ALL_APPLICANTS",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "Only full-time Master's and PhD study under the 2026-27 amended cycle.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-NOSST-02",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "HIGH",
+          "verification": "VERIFIED"
+        },
+        {
+          "condition_id": "nosst-qs",
+          "attribute": "qs_global_rank",
+          "operator": "lte",
+          "required_value": 1000,
+          "logic": "ALL_OF",
+          "applies_to": "ALL_APPLICANTS",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "Qualifying institution is within the top 1,000 QS World University Rankings.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-NOSST-01",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "HIGH",
+          "verification": "VERIFIED"
+        },
+        {
+          "condition_id": "nosst-marks-masters",
+          "attribute": "qualifying_marks_percent",
+          "operator": "gte",
+          "required_value": 55,
+          "logic": "ALL_OF",
+          "applies_to": "MASTERS",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "Bachelor's marks for Master's applicants.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-NOSST-01",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "HIGH",
+          "verification": "VERIFIED"
+        },
+        {
+          "condition_id": "nosst-marks-phd",
+          "attribute": "qualifying_marks_percent",
+          "operator": "gte",
+          "required_value": 55,
+          "logic": "ALL_OF",
+          "applies_to": "PHD",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "Master's marks for PhD applicants.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-NOSST-01",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "HIGH",
+          "verification": "VERIFIED"
+        },
+        {
+          "condition_id": "nosst-age-masters",
+          "attribute": "age_years",
+          "operator": "lte",
+          "required_value": 32,
+          "logic": "ALL_OF",
+          "applies_to": "MASTERS",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "Maximum age as of 1 July 2026.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-NOSST-01",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "HIGH",
+          "verification": "VERIFIED"
+        },
+        {
+          "condition_id": "nosst-age-phd",
+          "attribute": "age_years",
+          "operator": "lte",
+          "required_value": 35,
+          "logic": "ALL_OF",
+          "applies_to": "PHD",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "Maximum age as of 1 July 2026.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-NOSST-01",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "HIGH",
+          "verification": "VERIFIED"
+        },
+        {
+          "condition_id": "nosst-income",
+          "attribute": "annual_family_income_inr",
+          "operator": "lte",
+          "required_value": 600000,
+          "logic": "ALL_OF",
+          "applies_to": "ALL_APPLICANTS",
+          "mandatory": true,
+          "has_exception": true,
+          "exception_detail": "Income criterion does not apply to orphan applicants under the FAQ.",
+          "explanation_en": "Annual family income ceiling; FY 2025-26 certificate for this cycle.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-NOSST-01",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "HIGH",
+          "verification": "VERIFIED"
+        },
+        {
+          "condition_id": "nosst-not-joined",
+          "attribute": "already_joined_abroad",
+          "operator": "eq",
+          "required_value": false,
+          "logic": "ALL_OF",
+          "applies_to": "ALL_APPLICANTS",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "Applicants who have already joined the overseas course are not eligible for the current cycle.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-NOSST-01",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "HIGH",
+          "verification": "VERIFIED"
+        },
+        {
+          "condition_id": "nosst-one-child",
+          "attribute": "other_sibling_awarded",
+          "operator": "eq",
+          "required_value": false,
+          "logic": "ALL_OF",
+          "applies_to": "ALL_APPLICANTS",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "Only one child in a family and one-time assistance.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-NOSST-01",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "HIGH",
+          "verification": "VERIFIED"
+        }
+      ],
+      "editorial_notes": {
+        "granularity_decision": "One record for the Ministry of Tribal Affairs NOS-ST Central Sector Scheme. Keep separate from the Ministry of Social Justice NOS-SC etc., the Tamil Nadu Annal Ambedkar scheme and the Tamil Nadu Muslim overseas scholarship.",
+        "deduplication_note": "Do not merge with Annal Ambedkar: different ministry, eligible groups, income ceiling, age/marks and QS rank. Do not use pre-2026 NOS-ST guidelines to restore postdoctoral study.",
+        "open_questions": [
+          "Confirm the authoritative final extension date for the 2026-27 application window; all candidate dates are past",
+          "Confirm 2027-28 age, income reference year, selection priority and award allocation when notified",
+          "The 2026-27 result is provisional; final award status is not public in the retrieved source"
+        ],
+        "reviewer_notes": [
+          "The Ministry landing page's generic About text still says postdoctoral courses, but the 2026-27 cycle amendment and FAQ explicitly govern the current cycle and exclude postdoctoral study."
+        ]
+      }
+    },
+    {
+      "id": "national-overseas-scholarship-sc-etc",
+      "identity": {
+        "name_en": "National Overseas Scholarship (NOS) for SC, DNT, Landless Agricultural Labourers and Traditional Artisans",
+        "name_ta": "SC உள்ளிட்ட பிரிவினருக்கான தேசிய வெளிநாட்டுக் கல்வி உதவித்தொகை",
+        "name_ta_source": "RESEARCH_TRANSLATION",
+        "tamil_display_name_note": null,
+        "original_official_name": "National Overseas Scholarship Scheme for SC etc. Candidates",
+        "alternative_names": [
+          "National Overseas Scholarship for SC etc.",
+          "NOS for SC and other eligible categories"
+        ],
+        "acronym": "NOS-SC etc.",
+        "former_names": [],
+        "description_en": "A Central Sector scholarship of the Department of Social Justice and Empowerment for specified low-income categories pursuing Master's or PhD study abroad.",
+        "overview_en": "The 2026-27 scheme provides 125 fresh awards: 115 for Scheduled Castes, six for De-notified/Nomadic/Semi-Nomadic Tribes, and four for landless agricultural labourers and traditional artisans. The current guideline sets a 10% cap per State/UT, earmarks 30% of awards for women, and supports Master's and PhD study only. Core criteria indexed from the official guideline are at least 60% in the qualifying degree, age not above 35 as of 1 April, and family income not above ₹8 lakh in the relevant financial year. First-round selection prioritizes unconditional offers from top-500 QS-ranked institutions; the second round gives priority to top-500 offers and then other QS-ranked offers under the guideline. The official portal lists the 2026-27 first-round result; the second application round closed 2 December 2026 and corrections closed 6 December. The result contents and English guideline PDF were not retrievable, so detailed rules and benefit amounts remain indexed-only. This central scheme is separate from NOS-ST and Tamil Nadu's Annal Ambedkar scholarship.",
+        "overview_ta": "2026-27 திட்டத்தில் 125 புதிய விருதுகள்: SC 115, DNT/நாடோடி/அரைநாடோடி 6, நிலமற்ற விவசாயத் தொழிலாளர்கள்/பாரம்பரிய கைவினைஞர்கள் 4. மாநிலம்/UT ஒன்றுக்கு 10% உச்சவரம்பு; 30% பெண்களுக்கு. முதுகலை மற்றும் முனைவர் படிப்புகள் மட்டும். அதிகாரப்பூர்வ வழிகாட்டுதலின் தேடல்-குறியீட்டுப் பதிவின்படி 60% மதிப்பெண், 35 வயது, ₹8 லட்ச வருமான உச்சவரம்பு. முதல் சுற்றில் QS முதல் 500 முன்னுரிமை. 2026-27 இரண்டாம் சுற்று 2 டிசம்பர் 2026 முடிந்தது; திருத்தம் 6 டிசம்பர் முடிந்தது. அதிகாரப்பூர்வ முடிவு பட்டியல் உள்ளது, ஆனால் அதன் உள்ளடக்கம் மீட்கப்படவில்லை."
+      },
+      "jurisdiction": {
+        "level": "CENTRAL",
+        "geographic_applicability": "All India",
+        "urban_rural": "BOTH",
+        "tamil_nadu_access_note": "Tamil Nadu applicants use the same scheme rules as applicants elsewhere in India."
+      },
+      "classification": {
+        "category": "Education",
+        "subcategory": "Overseas higher-education scholarship for specified disadvantaged groups",
+        "scheme_type": [
+          "SCHOLARSHIP",
+          "FINANCIAL_ASSISTANCE"
+        ],
+        "target_beneficiary_groups": [
+          "Scheduled Caste students",
+          "De-notified, Nomadic and Semi-Nomadic Tribes",
+          "Landless Agricultural Labourers",
+          "Traditional Artisans",
+          "Women candidates within the earmarked share"
+        ],
+        "operational_status": "SEASONAL",
+        "continuing_or_time_limited": "CONTINUING",
+        "parent_scheme": null,
+        "components": [
+          "Master's Degree",
+          "PhD"
+        ],
+        "launch_date": null,
+        "rules_year": "National Overseas Scholarship guidelines applicable from selection year 2026-27"
+      },
+      "description": {
+        "en": "A Central Sector scholarship of the Department of Social Justice and Empowerment for specified low-income categories pursuing Master's or PhD study abroad.",
+        "ta": "2026-27 திட்டத்தில் 125 புதிய விருதுகள்: SC 115, DNT/நாடோடி/அரைநாடோடி 6, நிலமற்ற விவசாயத் தொழிலாளர்கள்/பாரம்பரிய கைவினைஞர்கள் 4. மாநிலம்/UT ஒன்றுக்கு 10% உச்சவரம்பு; 30% பெண்களுக்கு. முதுகலை மற்றும் முனைவர் படிப்புகள் மட்டும். அதிகாரப்பூர்வ வழிகாட்டுதலின் தேடல்-குறியீட்டுப் பதிவின்படி 60% மதிப்பெண், 35 வயது, ₹8 லட்ச வருமான உச்சவரம்பு. முதல் சுற்றில் QS முதல் 500 முன்னுரிமை. 2026-27 இரண்டாம் சுற்று 2 டிசம்பர் 2026 முடிந்தது; திருத்தம் 6 டிசம்பர் முடிந்தது. அதிகாரப்பூர்வ முடிவு பட்டியல் உள்ளது, ஆனால் அதன் உள்ளடக்கம் மீட்கப்படவில்லை.",
+        "ta_name_source": "RESEARCH_TRANSLATION",
+        "translation_review_required": true
+      },
+      "benefits": {
+        "summary_en": "Financial assistance for eligible Master's or PhD study abroad, including tuition and allowances for maintenance, contingency, visa, insurance and travel under the current guideline. The official 2026-27 guideline is indexed but not directly retrievable; verify exact foreign-currency rates and disbursement terms before publishing amounts.",
+        "summary_ta": "தகுதியான வெளிநாட்டு முதுகலை/முனைவர் படிப்புகளுக்கு கல்விக் கட்டணம், பராமரிப்பு, கூடுதல் கல்விச் செலவு, விசா, காப்பீடு, பயணம் உள்ளிட்ட உதவி. 2026-27 ஆங்கில வழிகாட்டி நேரடியாக கிடைக்காததால் துல்லியமான வெளிநாட்டு நாணயத் தொகைகளை மீண்டும் உறுதிப்படுத்தவும்.",
+        "amounts": [],
+        "benefit_components": [
+          {
+            "component": "Tuition fees",
+            "amount_value": null,
+            "amount_display": "Actual tuition/compulsory fees under the current guideline; exact current reimbursement details require direct PDF confirmation.",
+            "frequency": "ANNUAL",
+            "conditions": "Sanctioned course and institution.",
+            "fact_status": "PARTIALLY_VERIFIED"
+          },
+          {
+            "component": "Maintenance and other costs",
+            "amount_value": null,
+            "amount_display": "Maintenance allowance, contingency, visa, insurance and airfare are described in the indexed 2026-27 guideline; currency rates were not independently extracted from the PDF.",
+            "frequency": "ANNUAL",
+            "conditions": "Subject to Indian Mission and scheme approval.",
+            "fact_status": "PARTIALLY_VERIFIED"
+          }
+        ],
+        "proposed_changes": [],
+        "not_provided": [],
+        "important_limitations": [
+          "The annual 125 awards are subject to funds and category/state caps; selection is competitive.",
+          "Undergraduate study is not covered; the scheme is for Master's and PhD courses.",
+          "The 2026-27 first-round result is listed, but its contents were not retrieved.",
+          "The application portal is closed; no 2027-28 notice was found.",
+          "Exact financial assistance and the complete round-two priority wording are indexed-only until the official English PDF can be retrieved."
+        ],
+        "combinable_with_other_schemes": "No duplicate scholarship for the same course should be assumed; confirm the 2026-27 guideline's current restrictions before accepting other funding."
+      },
+      "eligibility": {
+        "summary_en": "An applicant in one of the four eligible categories, with at least 60% marks, age not above 35, family income within ₹8 lakh, and an eligible overseas Master's/PhD offer under the selection-round rules.",
+        "summary_ta": "SC, DNT/நாடோடி/அரைநாடோடி, நிலமற்ற விவசாயத் தொழிலாளர் அல்லது பாரம்பரிய கைவினைஞர் பிரிவில் உள்ளவர்; 60% மதிப்பெண், 35 வயது, ₹8 லட்ச வருமான வரம்பு மற்றும் சுற்று சார்ந்த சேர்க்கை விதிகள் பொருந்தும்.",
+        "criteria": [
+          {
+            "criterion": "Eligible category",
+            "requirement_en": "Scheduled Caste, DNT/Nomadic/Semi-Nomadic Tribe, Landless Agricultural Labourer or Traditional Artisan.",
+            "requirement_ta": null,
+            "mandatory": true,
+            "fact_status": "PARTIALLY_VERIFIED",
+            "source_ref": "SRC-T6-NOSSC-01"
+          },
+          {
+            "criterion": "Course level",
+            "requirement_en": "Master's or PhD study abroad; undergraduate study is excluded.",
+            "requirement_ta": null,
+            "mandatory": true,
+            "fact_status": "PARTIALLY_VERIFIED",
+            "source_ref": "SRC-T6-NOSSC-01"
+          },
+          {
+            "criterion": "Qualifying marks",
+            "requirement_en": "At least 60% or equivalent in the qualifying degree.",
+            "requirement_ta": null,
+            "mandatory": true,
+            "fact_status": "PARTIALLY_VERIFIED",
+            "source_ref": "SRC-T6-NOSSC-01"
+          },
+          {
+            "criterion": "Age",
+            "requirement_en": "Not more than 35 years as of 1 April of the selection year.",
+            "requirement_ta": null,
+            "mandatory": true,
+            "fact_status": "PARTIALLY_VERIFIED",
+            "source_ref": "SRC-T6-NOSSC-01"
+          },
+          {
+            "criterion": "Income",
+            "requirement_en": "Gross annual family income not above ₹8 lakh in the relevant completed financial year.",
+            "requirement_ta": null,
+            "mandatory": true,
+            "fact_status": "PARTIALLY_VERIFIED",
+            "source_ref": "SRC-T6-NOSSC-01"
+          },
+          {
+            "criterion": "University ranking",
+            "requirement_en": "Unconditional offer from a top-500 QS institution is first-round priority; the 2026-27 guideline defines further second-round priorities.",
+            "requirement_ta": null,
+            "mandatory": true,
+            "fact_status": "PARTIALLY_VERIFIED",
+            "source_ref": "SRC-T6-NOSSC-01"
+          }
+        ],
+        "unknown_criteria": [
+          "Exact 2026-27 benefit rates and allowable expenses",
+          "Detailed second-round priority and selection outcome",
+          "2027-28 window, ranking reference year and any revised criteria"
+        ]
+      },
+      "exclusions": {
+        "summary_en": "Undergraduate study, applicants outside the specified categories, and candidates who do not meet the academic, age, income or current round's admission/ranking conditions are excluded.",
+        "summary_ta": null,
+        "items": [
+          {
+            "exclusion_en": "Bachelor's/undergraduate course",
+            "exclusion_ta": null,
+            "basis": "EXPLICIT",
+            "source_ref": "SRC-T6-NOSSC-01"
+          },
+          {
+            "exclusion_en": "Applicant outside the listed categories",
+            "exclusion_ta": null,
+            "basis": "EXPLICIT",
+            "source_ref": "SRC-T6-NOSSC-01"
+          }
+        ]
+      },
+      "documents": [],
+      "application_process": {
+        "channel_type": "ONLINE_OFFICIAL_PORTAL",
+        "official_urls": [
+          "https://nos.dosje.gov.in/auth/sign-in",
+          "https://nosmsje.gov.in/result"
+        ],
+        "steps_en": [
+          "Use the current Ministry of Social Justice NOS/SAMAVESH portal and the cycle-specific notification.",
+          "Submit the category, income, marks, admission and other documents specified in that cycle's guideline.",
+          "Wait for round-specific scrutiny and merit ordering; an official portal result page lists the 2026-27 first-round result.",
+          "The 2026-27 second-round window and correction period have closed; no current registration is open."
+        ],
+        "steps_ta": [],
+        "approval_authority": "Department of Social Justice and Empowerment, Ministry of Social Justice and Empowerment",
+        "disbursement": "Financial assistance is released through the Ministry's prescribed mechanism and Indian Missions; confirm exact 2026-27 channel and reimbursement terms from the guideline.",
+        "tracking": "National Overseas Scholarship / SAMAVESH portal and official result page.",
+        "grievance": "National Overseas Scholarship portal and Department of Social Justice and Empowerment.",
+        "url_verification": "VERIFIED_INDEXED_ONLY"
+      },
+      "deadlines": {
+        "open_throughout_year": false,
+        "current_window": "2026-27 first-round result is listed; second-round applications ran 3 November-2 December 2026 and corrections ran 3-6 December. No current registration is open and no 2027-28 dates are published.",
+        "window_source_ref": "SRC-T6-NOSSC-03",
+        "renewal_required": false,
+        "renewal_detail": "Selection is by annual rounds; repeat award is not assumed.",
+        "deadline_confidence": "CONFIRMED_CURRENT"
+      },
+      "department": {
+        "ministry": "Ministry of Social Justice and Empowerment, Government of India",
+        "department": "Department of Social Justice and Empowerment",
+        "implementing_agency": "National Overseas Scholarship / SAMAVESH portal; disbursement through the Ministry's prescribed channels",
+        "directorate_or_board": null,
+        "district_office": null,
+        "helpline": null,
+        "email": null,
+        "website": "https://nos.dosje.gov.in/",
+        "grievance_portal": "https://nos.dosje.gov.in/",
+        "contact_verification": "VERIFIED_OFFICIAL"
+      },
+      "sources": [
+        {
+          "source_id": "SRC-T6-NOSSC-01",
+          "title": "National Overseas Scholarship Scheme for SC etc. Candidates — guidelines applicable from 2026-27",
+          "issuing_authority": "Department of Social Justice and Empowerment, Ministry of Social Justice and Empowerment, Government of India",
+          "url": "https://socialjustice.gov.in/writereaddata/UploadFile/68641776927848.pdf",
+          "source_type": "GOVT_SCHEME_GUIDELINES",
+          "publication_date": null,
+          "last_updated_date": null,
+          "accessed_date": "2026-12-18",
+          "is_official": true,
+          "evidence_strength": "MODERATE",
+          "claims_supported": [
+            "125 awards: 115 SC, 6 DNT/Nomadic/Semi-Nomadic, 4 landless agricultural labourers/traditional artisans",
+            "10% per-State/UT cap and 30% women earmark",
+            "Master's/PhD only, 60% marks, age up to 35, family income ceiling ₹8 lakh",
+            "First-round top-500 QS selection priority and second-round priority order",
+            "Annual maintenance, tuition, contingency, visa, insurance, airfare and other admissible costs"
+          ],
+          "relevant_section": null,
+          "limitations": "Official English PDF URL is indexed by search, but the Social Justice host returned HTTP 503 to direct page/PDF retrieval. Exact contents are therefore indexed-only; re-fetch and verify before production publication."
+        },
+        {
+          "source_id": "SRC-T6-NOSSC-02",
+          "title": "NOS Result — 2026-27 first-round result listing",
+          "issuing_authority": "National Overseas Scholarship Portal / Department of Social Justice and Empowerment",
+          "url": "https://nosmsje.gov.in/result",
+          "source_type": "OFFICIAL_SCHEME_PORTAL",
+          "publication_date": null,
+          "last_updated_date": null,
+          "accessed_date": "2026-12-18",
+          "is_official": true,
+          "evidence_strength": "MODERATE",
+          "claims_supported": [
+            "Official portal lists a 2026-27 first-round result"
+          ],
+          "relevant_section": null,
+          "limitations": "The result contents were not retrieved; do not state candidate counts or individual result details."
+        },
+        {
+          "source_id": "SRC-T6-NOSSC-03",
+          "title": "NOS Application Submission Window — second round, 2026-27",
+          "issuing_authority": "Department of Social Justice and Empowerment, Government of India",
+          "url": "https://www.dosje.gov.in/updates/nos-application-submission-window-second-round-year-2026-27/",
+          "source_type": "OFFICIAL_DEPARTMENT_WEBPAGE",
+          "publication_date": "2026-11-03",
+          "last_updated_date": null,
+          "accessed_date": "2026-12-18",
+          "is_official": true,
+          "evidence_strength": "MODERATE",
+          "claims_supported": [
+            "Second-round application window 3 November-2 December 2026",
+            "Correction window 3-6 December 2026",
+            "No new registrations during correction period"
+          ],
+          "relevant_section": null,
+          "limitations": "Notice was found in official indexing; direct page retrieval failed."
+        },
+        {
+          "source_id": "SRC-T6-NOSSC-04",
+          "title": "National Overseas Scholarship portal sign-in — registration closed",
+          "issuing_authority": "Department of Social Justice and Empowerment, Government of India",
+          "url": "https://nos.dosje.gov.in/auth/sign-in",
+          "source_type": "OFFICIAL_APPLICATION_PORTAL",
+          "publication_date": null,
+          "last_updated_date": null,
+          "accessed_date": "2026-12-18",
+          "is_official": true,
+          "evidence_strength": "STRONG",
+          "claims_supported": [
+            "Current portal states new applicant registrations are closed"
+          ],
+          "relevant_section": null,
+          "limitations": "The portal sign-in confirms no current registration window but does not provide next-cycle dates."
+        }
+      ],
+      "verification": {
+        "status": "PARTIALLY_VERIFIED",
+        "qa_result": "ACCEPTED_WITH_LIMITATIONS",
+        "urimai_review_date": "2026-12-18",
+        "next_review_due": "2027-03-31",
+        "confidence_notes": [
+          "The Department's official 2026-27 guideline PDF is discoverable and indexed; the host returned 503 to direct retrieval.",
+          "The official second-round window notice establishes that the 2026-27 cycle is closed.",
+          "The new official NOS portal sign-in directly states new applicant registrations are closed."
+        ],
+        "evidence_gaps": [
+          "Official 2026-27 English guidelines could not be directly fetched (HTTP 503); the rule text in this record is indexed-only",
+          "Official result page lists first-round result but result contents were not retrieved",
+          "Next selection year dates and any 2027-28 revisions are unknown",
+          "Exact benefit amounts in foreign currencies and current disbursement procedure require direct guideline confirmation"
+        ],
+        "conflicts": [],
+        "superseded_rules": []
+      },
+      "translations": {
+        "title_ta": "SC உள்ளிட்ட பிரிவினருக்கான தேசிய வெளிநாட்டுக் கல்வி உதவித்தொகை",
+        "short_description_ta": null,
+        "benefits_ta": [],
+        "eligibility_ta": [],
+        "exclusions_ta": [],
+        "documents_ta": [],
+        "application_steps_ta": [],
+        "warnings_ta": [],
+        "next_step_ta": null,
+        "review_flags": [
+          "Tamil content requires review"
+        ]
+      },
+      "citizen_answers": {
+        "what_is_it": {
+          "en": "A Central Sector scholarship for eligible SC, DNT, landless agricultural labourer and traditional artisan students studying abroad.",
+          "ta": "SC, DNT, நிலமற்ற விவசாயத் தொழிலாளர், பாரம்பரிய கைவினைஞர் மாணவர்களுக்கான மத்திய வெளிநாட்டு உதவித்தொகை.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "who_is_it_for": {
+          "en": "Applicants from the listed categories who meet the age, marks, income, course and round-specific offer rules.",
+          "ta": "பட்டியலிட்ட பிரிவுகளைச் சேர்ந்தவர்; வயது, மதிப்பெண், வருமானம், படிப்பு, சுற்று சார்ந்த சேர்க்கை விதிகளைப் பூர்த்தி செய்ய வேண்டும்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "what_you_get": {
+          "en": "Tuition and eligible living, contingency, travel, visa and insurance support; exact 2026-27 rates are indexed-only until the official PDF is retrievable.",
+          "ta": "கல்விக் கட்டணம் மற்றும் தகுதியுள்ள வாழ்க்கைச் செலவு, பயணம், விசா, காப்பீடு உதவி; 2026-27 தொகைகளை PDF கிடைத்த பின் உறுதிப்படுத்த வேண்டும்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "conditions": {
+          "en": "Master's/PhD only; 60% marks; age up to 35; family income up to ₹8 lakh; current cycle's QS and round rules apply.",
+          "ta": "முதுகலை/முனைவர் மட்டும்; 60%; வயது 35 வரை; வருமானம் ₹8 லட்சம் வரை; தற்போதைய சுற்று QS விதிகள் பொருந்தும்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "who_cannot_apply": {
+          "en": "Applicants outside the specified categories or below the marks/age/income/round-specific admission requirements; undergraduate applicants.",
+          "ta": "தகுதியற்ற பிரிவு, மதிப்பெண்/வயது/வருமானம்/சேர்க்கை விதிகளைப் பூர்த்தி செய்யாதோர்; இளங்கலை விண்ணப்பதாரர்கள்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "documents_needed": {
+          "en": "Follow the current scheme guideline and portal checklist; exact 2026-27 list was not fully retrieved.",
+          "ta": "நடப்பு வழிகாட்டி மற்றும் இணையதள ஆவணப் பட்டியலைப் பின்பற்றவும்; 2026-27 முழுப் பட்டியல் மீட்கப்படவில்லை.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "where_to_apply": {
+          "en": "National Overseas Scholarship / SAMAVESH portal; the 2026-27 application rounds are closed.",
+          "ta": "தேசிய வெளிநாட்டு உதவித்தொகை / SAMAVESH இணையதளம்; 2026-27 விண்ணப்பச் சுற்றுகள் முடிந்தன.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "deadline": {
+          "en": "The second round closed on 2 December 2026; no next-cycle date is announced.",
+          "ta": "இரண்டாம் சுற்று 2 டிசம்பர் 2026 முடிந்தது; அடுத்த சுழற்சி தேதி அறிவிக்கப்படவில்லை.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        },
+        "verify_before_applying": {
+          "en": "The current English guideline PDF returned 503; check the official portal for exact 2026-27 rules and next-cycle dates.",
+          "ta": "தற்போதைய ஆங்கில வழிகாட்டி PDF 503 பிழை அளித்தது; துல்லிய விதி மற்றும் அடுத்த தேதியை அதிகாரப்பூர்வ இணையதளத்தில் உறுதிப்படுத்தவும்.",
+          "ta_name_source": "RESEARCH_TRANSLATION",
+          "translation_review_required": true
+        }
+      },
+      "eligibility_rules": [
+        {
+          "condition_id": "nossc-category",
+          "attribute": "category",
+          "operator": "in",
+          "required_value": [
+            "SC",
+            "DNT",
+            "NOMADIC",
+            "SEMI_NOMADIC",
+            "LANDLESS_AGRICULTURAL_LABOURER",
+            "TRADITIONAL_ARTISAN"
+          ],
+          "logic": "ALL_OF",
+          "applies_to": "ALL_APPLICANTS",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "Applicant must be in one of the target categories.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-NOSSC-01",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "MEDIUM",
+          "verification": "PARTIALLY_VERIFIED"
+        },
+        {
+          "condition_id": "nossc-level",
+          "attribute": "course_level",
+          "operator": "in",
+          "required_value": [
+            "MASTERS",
+            "PHD"
+          ],
+          "logic": "ALL_OF",
+          "applies_to": "ALL_APPLICANTS",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "The 2026-27 scheme covers Master's and PhD courses abroad, not bachelor's study.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-NOSSC-01",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "MEDIUM",
+          "verification": "PARTIALLY_VERIFIED"
+        },
+        {
+          "condition_id": "nossc-marks",
+          "attribute": "qualifying_marks_percent",
+          "operator": "gte",
+          "required_value": 60,
+          "logic": "ALL_OF",
+          "applies_to": "ALL_APPLICANTS",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "Minimum qualifying marks.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-NOSSC-01",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "MEDIUM",
+          "verification": "PARTIALLY_VERIFIED"
+        },
+        {
+          "condition_id": "nossc-age",
+          "attribute": "age_years",
+          "operator": "lte",
+          "required_value": 35,
+          "logic": "ALL_OF",
+          "applies_to": "ALL_APPLICANTS",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "Maximum age as of 1 April of the selection year.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-NOSSC-01",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "MEDIUM",
+          "verification": "PARTIALLY_VERIFIED"
+        },
+        {
+          "condition_id": "nossc-income",
+          "attribute": "annual_family_income_inr",
+          "operator": "lte",
+          "required_value": 800000,
+          "logic": "ALL_OF",
+          "applies_to": "ALL_APPLICANTS",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "Family income ceiling in the last completed financial year.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-NOSSC-01",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "MEDIUM",
+          "verification": "PARTIALLY_VERIFIED"
+        },
+        {
+          "condition_id": "nossc-first-round-qs",
+          "attribute": "qs_global_rank",
+          "operator": "lte",
+          "required_value": 500,
+          "logic": "ALL_OF",
+          "applies_to": "FIRST_ROUND",
+          "mandatory": true,
+          "has_exception": false,
+          "exception_detail": null,
+          "explanation_en": "First-round priority requires top-500 QS offer; second-round rules differ.",
+          "explanation_ta": null,
+          "evidence_ref": "SRC-T6-NOSSC-01",
+          "effective_date": null,
+          "end_date": null,
+          "confidence": "MEDIUM",
+          "verification": "PARTIALLY_VERIFIED"
+        }
+      ],
+      "editorial_notes": {
+        "granularity_decision": "One separate record for the Central Sector NOS for SC etc. candidates (SC/DNT/LAL/TA). Keep distinct from NOS-ST under the Ministry of Tribal Affairs and from Tamil Nadu's Annal Ambedkar scheme.",
+        "deduplication_note": "Not NOS-ST (ST-only, ₹6 lakh ceiling, 55% and 20 awards) and not Annal Ambedkar (Tamil Nadu scheme, different communities and assistance slabs).",
+        "open_questions": [
+          "Re-fetch the official English 2026-27 guideline PDF and extract the full financial-assistance table",
+          "Retrieve the first-round result contents",
+          "Confirm whether any later 2026-27 round/result notice followed the second-round window",
+          "Monitor 2027-28 notification"
+        ],
+        "reviewer_notes": [
+          "Source server https://socialjustice.gov.in returned HTTP 503; 2026-27 guideline text is from its official indexed PDF result and must remain visibly marked as indexed-only."
+        ]
+      }
+    }
+  ]
+}
